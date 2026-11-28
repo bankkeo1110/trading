@@ -20255,7 +20255,10 @@
   "time": "2026-11-28 16:01",
   "sl": 71.88839448548235,
   "tp1": 70.11160551451765,
-  "tp2": 69.22321102903531
+  "tp2": 69.22321102903531,
+  "outcome": "win",
+  "bars": 9,
+  "pnl_pct": 1.25
  },
  {
   "symbol": "SUIUSDT",
@@ -20461,5 +20464,70 @@
   "sl": 1628.700576236523,
   "tp1": 1671.408271290431,
   "tp2": 1689.166542580862
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tf": "1h",
+  "candle": 1795885200000,
+  "price": 70.3,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -15,
+    "note": "ADX 35: xu hướng giảm mạnh"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 dưới EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": -20,
+    "note": "MACD dưới đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -3.4,
+    "note": "RSI 37: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 50: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 5,
+    "note": "giá gần BB dưới"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.9 lần TB20)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 0.570757653901859,
+  "rsi": 36.528837385613926,
+  "adx": 34.6112767025771,
+  "swing_low": 70.07,
+  "swing_high": 71.29,
+  "score": -51,
+  "rating": "strong_sell",
+  "type": "advice",
+  "ts": 1795889120,
+  "time": "2026-11-29 01:05",
+  "sl": 71.15613648085278,
+  "tp1": 69.44386351914721,
+  "tp2": 68.58772703829442
  }
 ]
