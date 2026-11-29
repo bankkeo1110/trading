@@ -22048,7 +22048,10 @@
   "time": "2026-11-29 21:04",
   "sl": 58025.372532465895,
   "tp1": 60313.21240260232,
-  "tp2": 60948.094805204644
+  "tp2": 60948.094805204644,
+  "outcome": "win",
+  "bars": 5,
+  "pnl_pct": 1.06
  },
  {
   "symbol": "ETHUSDT",
@@ -22118,7 +22121,10 @@
   "time": "2026-11-29 21:04",
   "sl": 1595.9957823090951,
   "tp1": 1675.7926530727148,
-  "tp2": 1697.4953061454296
+  "tp2": 1697.4953061454296,
+  "outcome": "win",
+  "bars": 5,
+  "pnl_pct": 1.31
  },
  {
   "symbol": "SUIUSDT",
@@ -22188,7 +22194,10 @@
   "time": "2026-11-29 21:04",
   "sl": 0.6326476288200797,
   "tp1": 0.6685571135397609,
-  "tp2": 0.6780142270795219
+  "tp2": 0.6780142270795219,
+  "outcome": "win",
+  "bars": 5,
+  "pnl_pct": 1.43
  },
  {
   "symbol": "ETHUSDT",
@@ -22383,6 +22392,74 @@
   "time": "2026-11-30 01:03",
   "sl": 60685.22700759655,
   "tp1": 59447.85299240345,
-  "tp2": 58829.165984806896
+  "tp2": 58829.165984806896,
+  "outcome": "loss",
+  "bars": 1,
+  "pnl_pct": -1.03
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tf": "1h",
+  "candle": 1795975200000,
+  "price": 72.58,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 10,
+    "note": "ADX 28: xu hướng tăng vừa"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 10,
+    "note": "xu hướng lẫn lộn (giá trên EMA200, EMA20 trên EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": 20,
+    "note": "MACD trên đường tín hiệu, động lượng tăng dần"
+   },
+   {
+    "name": "RSI",
+    "points": 4.5,
+    "note": "RSI 68: nghiêng mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": -3,
+    "note": "K 98: vùng quá mua"
+   },
+   {
+    "name": "Bollinger",
+    "points": -10,
+    "note": "giá ở BB trên"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 5,
+    "note": "nến tăng với khối lượng gấp 2.2 lần TB20"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 0.6696668076593257,
+  "rsi": 67.93329404336359,
+  "adx": 27.715769624659494,
+  "swing_low": 69.12,
+  "swing_high": 72.89,
+  "score": 28,
+  "rating": "buy",
+  "type": "advice",
+  "ts": 1795978875,
+  "time": "2026-11-30 02:01",
+  "sl": 71.57549978851101,
+  "tp1": 73.58450021148899,
+  "tp2": 74.58900042297797
  }
 ]
