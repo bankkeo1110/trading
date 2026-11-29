@@ -1,7 +1,7 @@
 {
- "BTCUSDT|1h|squeeze": true,
+ "BTCUSDT|1h|squeeze": false,
  "BTCUSDT|4h|lower": {
-  "candle": 1795622400000,
+  "candle": 1795939200000,
   "level": "near"
  },
  "BTCUSDT|4h|squeeze": false,
@@ -10,25 +10,25 @@
   "level": "touch"
  },
  "BTCUSDT|1d|squeeze": false,
- "ETHUSDT|1h|squeeze": true,
+ "ETHUSDT|1h|squeeze": false,
  "ETHUSDT|4h|squeeze": false,
  "ETHUSDT|1d|lower": {
   "candle": 1795219200000,
   "level": "near"
  },
  "ETHUSDT|1d|squeeze": false,
- "SOLUSDT|1h|squeeze": true,
+ "SOLUSDT|1h|squeeze": false,
  "SOLUSDT|4h|squeeze": true,
  "SOLUSDT|1d|lower": {
   "candle": 1795219200000,
   "level": "near"
  },
  "SOLUSDT|1d|squeeze": false,
- "SUIUSDT|1h|squeeze": true,
+ "SUIUSDT|1h|squeeze": false,
  "SUIUSDT|4h|squeeze": false,
  "SUIUSDT|1d|squeeze": false,
  "ETHUSDT|4h|lower": {
-  "candle": 1795896000000,
+  "candle": 1795939200000,
   "level": "near"
  },
  "SUIUSDT|1d|lower": {
@@ -96,28 +96,28 @@
   "watch_candle": 1795478400000
  },
  "SOLUSDT|4h|lower": {
-  "candle": 1795608000000,
-  "level": "touch"
+  "candle": 1795939200000,
+  "level": "near"
  },
  "BTCUSDT|1h|lower": {
-  "candle": 1795874400000,
-  "level": "near"
+  "candle": 1795939200000,
+  "level": "touch"
  },
  "SOLUSDT|1h|lower": {
-  "candle": 1795899600000,
-  "level": "near"
+  "candle": 1795939200000,
+  "level": "touch"
  },
  "SUIUSDT|1h|lower": {
-  "candle": 1795921200000,
-  "level": "near"
+  "candle": 1795939200000,
+  "level": "touch"
  },
  "ETHUSDT|1h|lower": {
-  "candle": 1795914000000,
-  "level": "near"
+  "candle": 1795939200000,
+  "level": "touch"
  },
  "SUIUSDT|4h|lower": {
-  "candle": 1795924800000,
-  "level": "near"
+  "candle": 1795939200000,
+  "level": "touch"
  },
  "SOLUSDT|1h|upper": {
   "candle": 1795939200000,
