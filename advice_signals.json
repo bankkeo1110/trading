@@ -20727,5 +20727,65 @@
   "sl": 1660.2477221418771,
   "tp1": 1627.9722778581227,
   "tp2": 1611.8345557162456
+ },
+ {
+  "symbol": "SUIUSDT",
+  "tf": "1d",
+  "candle": 1795824000000,
+  "price": 0.6556,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -15,
+    "note": "ADX 39: xu hướng giảm mạnh"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -30,
+    "note": "xu hướng giảm rõ (giá < EMA200, EMA20 < EMA50 < EMA200)"
+   },
+   {
+    "name": "MACD",
+    "points": 10,
+    "note": "MACD trên đường tín hiệu, động lượng tăng dần"
+   },
+   {
+    "name": "RSI",
+    "points": -4.2,
+    "note": "RSI 33: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": -3,
+    "note": "K 88: vùng quá mua"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.26)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.5 lần TB20)"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": -1,
+  "atr": 0.05348370808798191,
+  "rsi": 33.399310061689135,
+  "adx": 39.043578844017524,
+  "swing_low": 0.5882,
+  "swing_high": 0.7342,
+  "score": -42,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1795910677,
+  "time": "2026-11-29 07:04",
+  "sl": 0.7358255621319728,
+  "tp1": 0.5753744378680271,
+  "tp2": 0.49514887573605426
  }
 ]
