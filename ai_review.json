@@ -1,5 +1,41 @@
 [
  {
+  "time": "2026-11-30 04:15",
+  "ok": true,
+  "error": "",
+  "report": "Tổng quan: 241 lệnh đã chấm, thắng 138, thua 89, hết hạn 14. Tỉ lệ thắng 60,8% (hoà vốn khoảng 50%), lãi trung bình +0,36%/lệnh. Bot đang có lãi nhưng lợi nhuận tập trung ở tín hiệu điểm cao.\n\nNhóm tốt: SUI 72,9% (51 lệnh, +0,99%), ETH 62,9%. Lệnh thuận xu hướng thắng 63,3% (+0,56%). Mức \"bán mạnh\" thắng 73,1% (110 lệnh, +0,88%). Điểm từ 50 trở lên thắng 72% với 100 lệnh, và 85,7% với 16 lệnh ở mức 65+ (mẫu nhỏ). Khung 1h thắng 61,5% (180 lệnh). Khung 1d chỉ có 5 lệnh nên chưa kết luận được.\n\nNhóm kém: điểm 20-49 thắng chỉ 46-49% và lỗ nhẹ (khoảng -0,15%/lệnh). Mức \"nên mua\" thắng 40% (62 lệnh, -0,51%) và có 12 lệnh hết hạn. Lệnh đảo chiều thắng 55,1% với PnL ≈ 0 và 14 lệnh hết hạn. SOL yếu nhất, thắng 51,8%. BTC thắng 57,4% nhưng lãi rất mỏng (+0,09%). Mức \"mạnh mua\" chỉ có 6 lệnh nên chỉ là dấu hiệu.\n\nChỉ báo: Khối lượng cùng chiều thắng 75,5% (+1,16%, 56 lệnh), ADX/DI cùng chiều thắng 66% so với 47,7% khi ngược chiều, nên cả hai đều hữu ích. Bollinger đang gây hại: khi cùng chiều lệnh chỉ thắng 37,8% (-0,73%, 48 lệnh), còn khi ngược chiều thắng 72,7% (+1,21%). Điều này cho thấy tín hiệu hay bị chốt quá muộn khi giá đã chạy sát dải. Stoch RSI cùng chiều cũng kém hơn ngược chiều (54,5% so với 66,7%), nhưng chênh lệch còn nhẹ.\n\nVì sao thua gần đây: phần lớn là lệnh BÁN ở 1h trong lúc giá hồi lên. Các chỉ báo xu hướng đang âm nhưng RSI, Bollinger và Stoch đã quá bán, nên giá bật ngược (nhiều lệnh SOL liên tiếp). Có thêm vài lệnh điểm thấp (-20 đến -30) với các chỉ báo mâu thuẫn nhau. Lệnh mua đảo chiều ETH điểm 32 thua vì +50 xác nhận bị EMA và ADX đang âm kéo ngược.\n\nLời khuyên: ưu tiên tín hiệu có điểm từ 50 trở lên và thuận xu hướng. Với điểm 20-49, chỉ vào lệnh khi khối lượng và ADX cùng chiều. Thận trọng với lệnh đảo chiều và với BÁN khi RSI hoặc Bollinger đã ở vùng cực.",
+  "changes": [
+   {
+    "param": "weak",
+    "old": 20,
+    "new": 26.0,
+    "reason": "Điểm 20-34 thắng 49,2% (70 lệnh, -0,13%) và 35-49 thắng 45,8% (55 lệnh, -0,16%), trong khi 50-64 thắng 72%. Mức 'nên mua' thắng chỉ 40% (-0,51%). Nâng ngưỡng lên 26 (tối đa +30%) để lọc bớt lệnh yếu."
+   },
+   {
+    "param": "w_bb",
+    "old": 1,
+    "new": 0.7,
+    "reason": "Bollinger cùng chiều lệnh thắng chỉ 37,8% (48 lệnh, -0,73%), ngược chiều thắng 72,7% (57 lệnh, +1,21%). Giảm trọng số để đỡ đẩy điểm sai."
+   },
+   {
+    "param": "w_confirm",
+    "old": 1,
+    "new": 0.7,
+    "reason": "Lệnh đảo chiều có PnL ≈ -0,03%, thắng 55,1% và 14 lệnh hết hạn (83 lệnh). Xác nhận đảo chiều +50 khiến lệnh điểm thấp vượt ngưỡng, ví dụ ETH điểm 32 thua. Giảm trọng số để cần thêm đồng thuận."
+   },
+   {
+    "param": "w_volume",
+    "old": 1,
+    "new": 1.3,
+    "reason": "Khối lượng cùng chiều thắng 75,5% (56 lệnh, +1,16%), ngược chiều 33,3% (chỉ 9 lệnh). Tăng nhẹ trọng số vì đây là chỉ báo lọc tốt."
+   }
+  ],
+  "rejected": [],
+  "resolved": 241,
+  "params_id": "7817b218",
+  "summary": "Đã chấm 241 tín hiệu: 138 đúng, 89 sai, 14 hết hạn (tỉ lệ đúng 61%, lãi/lỗ TB 0.36%).\nTheo khung: 1d 60% (5), 1h 62% (180), 4h 58% (56)\nTheo coin: BTC 57% (65), ETH 63% (65), SOL 52% (60), SUI 73% (51)\nCanh mua/bán: 38/64 đi đúng hướng sau 12 nến.\nĐang chờ kết quả: 19."
+ },
+ {
   "time": "2026-11-23 03:18",
   "ok": true,
   "error": "",
