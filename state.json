@@ -121,7 +121,7 @@
  },
  "SOLUSDT|1h|upper": {
   "candle": 1796079600000,
-  "level": "near"
+  "level": "touch"
  },
  "SUIUSDT|1h|upper": {
   "candle": 1796079600000,
@@ -136,7 +136,7 @@
   "level": "near"
  },
  "SOLUSDT|4h|upper": {
-  "candle": 1795780800000,
+  "candle": 1796068800000,
   "level": "near"
  },
  "SUIUSDT|4h|upper": {
