@@ -1,8 +1,8 @@
 {
  "BTCUSDT|1h|squeeze": false,
  "BTCUSDT|4h|lower": {
-  "candle": 1796040000000,
-  "level": "touch"
+  "candle": 1796054400000,
+  "level": "near"
  },
  "BTCUSDT|4h|squeeze": true,
  "BTCUSDT|1d|lower": {
@@ -100,8 +100,8 @@
   "level": "near"
  },
  "BTCUSDT|1h|lower": {
-  "candle": 1796050800000,
-  "level": "touch"
+  "candle": 1796054400000,
+  "level": "near"
  },
  "SOLUSDT|1h|lower": {
   "candle": 1796050800000,
