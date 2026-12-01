@@ -24594,5 +24594,70 @@
   "sl": 61772.38384172496,
   "tp1": 60218.51847482513,
   "tp2": 59401.36694965026
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "candle": 1796140800000,
+  "price": 60716.98,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 10,
+    "note": "ADX 22: xu hướng tăng vừa"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 10,
+    "note": "xu hướng lẫn lộn (giá trên EMA200, EMA20 trên EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": 10,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": 1.4,
+    "note": "RSI 56: nghiêng mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 30: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.60)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.8 lần TB20)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 546.1785632099476,
+  "rsi": 55.74470622390465,
+  "adx": 21.966082332137642,
+  "swing_low": 60136.82,
+  "swing_high": 61500.0,
+  "score": 23,
+  "rating": "buy",
+  "type": "advice",
+  "ts": 1796144620,
+  "time": "2026-12-02 00:03",
+  "sl": 59897.71215518508,
+  "tp1": 61536.24784481493,
+  "tp2": 62355.51568962984
  }
 ]
