@@ -100,19 +100,19 @@
   "level": "near"
  },
  "BTCUSDT|1h|lower": {
-  "candle": 1796173200000,
+  "candle": 1796176800000,
   "level": "near"
  },
  "SOLUSDT|1h|lower": {
   "candle": 1796176800000,
-  "level": "near"
+  "level": "touch"
  },
  "SUIUSDT|1h|lower": {
   "candle": 1796176800000,
-  "level": "near"
+  "level": "touch"
  },
  "ETHUSDT|1h|lower": {
-  "candle": 1796173200000,
+  "candle": 1796176800000,
   "level": "near"
  },
  "SUIUSDT|4h|lower": {
