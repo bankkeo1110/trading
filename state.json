@@ -96,7 +96,7 @@
   "watch_candle": 1795478400000
  },
  "SOLUSDT|4h|lower": {
-  "candle": 1796241600000,
+  "candle": 1796270400000,
   "level": "near"
  },
  "BTCUSDT|1h|lower": {
@@ -109,11 +109,11 @@
  },
  "SUIUSDT|1h|lower": {
   "candle": 1796274000000,
-  "level": "near"
+  "level": "touch"
  },
  "ETHUSDT|1h|lower": {
   "candle": 1796274000000,
-  "level": "near"
+  "level": "touch"
  },
  "SUIUSDT|4h|lower": {
   "candle": 1796054400000,
