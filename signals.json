@@ -1,41 +1,5 @@
 [
  {
-  "symbol": "ETHUSDT",
-  "tf": "1h",
-  "candle": 1795734000000,
-  "price": 1689.4,
-  "mid": 1698.0114999999998,
-  "upper": 1709.8199787758626,
-  "lower": 1686.203021224137,
-  "pctb": 0.13536793504671624,
-  "rsi": 46.807681993412245,
-  "side": null,
-  "level": null,
-  "squeeze": true,
-  "ts": 1795737497,
-  "time": "2026-11-27 06:58",
-  "confluence": [],
-  "type": "squeeze"
- },
- {
-  "symbol": "SOLUSDT",
-  "tf": "1h",
-  "candle": 1795737600000,
-  "price": 71.07,
-  "mid": 71.0615,
-  "upper": 71.51454635524414,
-  "lower": 70.60845364475585,
-  "pctb": 0.5093809385083977,
-  "rsi": 54.36324613693832,
-  "side": null,
-  "level": null,
-  "squeeze": true,
-  "ts": 1795738121,
-  "time": "2026-11-27 07:08",
-  "confluence": [],
-  "type": "squeeze"
- },
- {
   "symbol": "SOLUSDT",
   "tf": "1h",
   "candle": 1795737600000,
@@ -9645,6 +9609,48 @@
   "squeeze": false,
   "ts": 1796317882,
   "time": "2026-12-04 00:11",
+  "confluence": [
+   "4h",
+   "1d"
+  ],
+  "type": "band"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tf": "4h",
+  "candle": 1796313600000,
+  "price": 66.89,
+  "mid": 71.2485,
+  "upper": 76.48520994041107,
+  "lower": 66.01179005958895,
+  "pctb": 0.08385130648864218,
+  "rsi": 38.627665298703185,
+  "side": "lower",
+  "level": "near",
+  "squeeze": false,
+  "ts": 1796321631,
+  "time": "2026-12-04 01:13",
+  "confluence": [
+   "4h",
+   "1d"
+  ],
+  "type": "band"
+ },
+ {
+  "symbol": "SUIUSDT",
+  "tf": "4h",
+  "candle": 1796313600000,
+  "price": 0.6256,
+  "mid": 0.66177,
+  "upper": 0.7019259011852554,
+  "lower": 0.6216140988147445,
+  "pctb": 0.049630329137266366,
+  "rsi": 40.24958365722819,
+  "side": "lower",
+  "level": "near",
+  "squeeze": false,
+  "ts": 1796321631,
+  "time": "2026-12-04 01:13",
   "confluence": [
    "4h",
    "1d"
