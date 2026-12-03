@@ -33,7 +33,7 @@
  },
  "SUIUSDT|1d|lower": {
   "candle": 1796256000000,
-  "level": "near"
+  "level": "touch"
  },
  "advice|BTCUSDT|1h": {
   "rating": "watch_buy",
@@ -109,7 +109,7 @@
  },
  "SUIUSDT|1h|lower": {
   "candle": 1796295600000,
-  "level": "near"
+  "level": "touch"
  },
  "ETHUSDT|1h|lower": {
   "candle": 1796295600000,
