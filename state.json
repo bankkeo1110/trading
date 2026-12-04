@@ -105,11 +105,11 @@
  },
  "SOLUSDT|1h|lower": {
   "candle": 1796410800000,
-  "level": "near"
+  "level": "touch"
  },
  "SUIUSDT|1h|lower": {
-  "candle": 1796407200000,
-  "level": "touch"
+  "candle": 1796410800000,
+  "level": "near"
  },
  "ETHUSDT|1h|lower": {
   "candle": 1796371200000,
