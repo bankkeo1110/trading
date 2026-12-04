@@ -3,13 +3,13 @@
   {
    "symbol": "BTCUSDT",
    "tf": "1h",
-   "candle": 1796374800000,
-   "price": 50492.42,
+   "candle": 1796378400000,
+   "price": 51259.23,
    "parts": [
     {
      "name": "ADX/DI",
      "points": -5.0,
-     "note": "ADX 36: xu hướng giảm mạnh — giảm trọng số vì quá bán"
+     "note": "ADX 35: xu hướng giảm mạnh — giảm trọng số vì quá bán"
     },
     {
      "name": "EMA 20/50/200",
@@ -18,33 +18,33 @@
     },
     {
      "name": "MACD",
-     "points": 0,
-     "note": "MACD trên đường tín hiệu, động lượng giảm dần"
+     "points": 10,
+     "note": "MACD trên đường tín hiệu, động lượng tăng dần"
     },
     {
      "name": "RSI",
-     "points": -4.5,
-     "note": "RSI 32: nghiêng bán"
+     "points": -2.9,
+     "note": "RSI 39: nghiêng bán"
     },
     {
      "name": "Stoch RSI",
      "points": 0,
-     "note": "K 25: trung tính"
+     "note": "K 41: trung tính"
     },
     {
      "name": "Bollinger",
-     "points": 5,
-     "note": "giá gần BB dưới"
+     "points": 0,
+     "note": "giá trong dải (%B 0.28)"
     },
     {
      "name": "Khối lượng",
      "points": 0,
-     "note": "khối lượng bình thường (0.7 lần TB20)"
+     "note": "khối lượng bình thường (1.0 lần TB20)"
     },
     {
      "name": "Xác nhận đảo chiều",
-     "points": 25,
-     "note": "phân kỳ tăng (giá tạo đáy thấp hơn nhưng RSI cao hơn)"
+     "points": 50,
+     "note": "RSI quay lên trên 30; phân kỳ tăng (giá tạo đáy thấp hơn nhưng RSI cao hơn)"
     },
     {
      "name": "Khung 1d",
@@ -56,16 +56,16 @@
    "zone": 1,
    "in_zone": false,
    "ema_trend": -1,
-   "atr": 1153.1993401680218,
-   "rsi": 31.94534778830554,
-   "adx": 36.15711242141975,
+   "atr": 1179.180815892491,
+   "rsi": 38.510212601190865,
+   "adx": 35.30818901630626,
    "swing_low": 50100.0,
    "swing_high": 53637.54,
-   "score": 2,
-   "rating": "watch_buy",
-   "sl": 50492.42,
-   "tp1": 50492.42,
-   "tp2": 50492.42
+   "score": 34,
+   "rating": "buy",
+   "sl": 49510.40959205375,
+   "tp1": 53028.00122383874,
+   "tp2": 54796.772447677475
   },
   {
    "symbol": "BTCUSDT",
@@ -762,7 +762,7 @@
  ],
  "overall": {
   "BTCUSDT": {
-   "score": 7,
+   "score": 12,
    "rating": "watch_buy"
   },
   "ETHUSDT": {
