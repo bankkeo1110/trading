@@ -32,8 +32,8 @@
   "level": "near"
  },
  "SUIUSDT|1d|lower": {
-  "candle": 1796256000000,
-  "level": "touch"
+  "candle": 1796342400000,
+  "level": "near"
  },
  "advice|BTCUSDT|1h": {
   "rating": "sell",
@@ -105,10 +105,10 @@
  },
  "SOLUSDT|1h|lower": {
   "candle": 1796396400000,
-  "level": "near"
+  "level": "touch"
  },
  "SUIUSDT|1h|lower": {
-  "candle": 1796302800000,
+  "candle": 1796396400000,
   "level": "near"
  },
  "ETHUSDT|1h|lower": {
