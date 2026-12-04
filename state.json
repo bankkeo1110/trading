@@ -14,7 +14,7 @@
  "ETHUSDT|4h|squeeze": false,
  "ETHUSDT|1d|lower": {
   "candle": 1796342400000,
-  "level": "near"
+  "level": "touch"
  },
  "ETHUSDT|1d|squeeze": false,
  "SOLUSDT|1h|squeeze": false,
@@ -28,7 +28,7 @@
  "SUIUSDT|4h|squeeze": false,
  "SUIUSDT|1d|squeeze": false,
  "ETHUSDT|4h|lower": {
-  "candle": 1796313600000,
+  "candle": 1796356800000,
   "level": "near"
  },
  "SUIUSDT|1d|lower": {
