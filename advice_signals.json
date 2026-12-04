@@ -26369,7 +26369,10 @@
   "time": "2026-12-03 23:03",
   "sl": 50292.27158339708,
   "tp1": 56370.32524980875,
-  "tp2": 58058.51049961751
+  "tp2": 58058.51049961751,
+  "outcome": "loss",
+  "bars": 16,
+  "pnl_pct": -8.03
  },
  {
   "symbol": "ETHUSDT",
@@ -27684,7 +27687,10 @@
   "time": "2026-12-04 09:01",
   "sl": 54423.27028589377,
   "tp1": 50662.50971410623,
-  "tp2": 48782.12942821246
+  "tp2": 48782.12942821246,
+  "outcome": "win",
+  "bars": 6,
+  "pnl_pct": 3.58
  },
  {
   "symbol": "SOLUSDT",
@@ -27880,5 +27886,75 @@
   "sl": 68.76101208010745,
   "tp1": 64.91898791989256,
   "tp2": 62.99797583978512
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "candle": 1796367600000,
+  "price": 50624.86,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -5.0,
+    "note": "ADX 36: xu hướng giảm mạnh — giảm trọng số vì quá bán"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10.0,
+    "note": "xu hướng giảm rõ (giá < EMA200, EMA20 < EMA50 < EMA200) — giảm trọng số vì quá bán"
+   },
+   {
+    "name": "MACD",
+    "points": 0,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": 15,
+    "note": "RSI 30: quá bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 30: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 10,
+    "note": "giá ở BB dưới"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (1.5 lần TB20)"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": 25,
+    "note": "phân kỳ tăng (giá tạo đáy thấp hơn nhưng RSI cao hơn)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 1,
+  "in_zone": true,
+  "ema_trend": -1,
+  "atr": 1146.9033175631155,
+  "rsi": 29.95783012019551,
+  "adx": 36.2025937199299,
+  "swing_low": 50192.0,
+  "swing_high": 54348.89,
+  "score": 27,
+  "rating": "buy",
+  "type": "advice",
+  "ts": 1796371405,
+  "time": "2026-12-04 15:03",
+  "sl": 49618.54834121844,
+  "tp1": 52345.21497634467,
+  "tp2": 54065.569952689344
  }
 ]
