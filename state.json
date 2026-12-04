@@ -1,12 +1,12 @@
 {
  "BTCUSDT|1h|squeeze": false,
  "BTCUSDT|4h|lower": {
-  "candle": 1796328000000,
-  "level": "touch"
+  "candle": 1796342400000,
+  "level": "near"
  },
  "BTCUSDT|4h|squeeze": false,
  "BTCUSDT|1d|lower": {
-  "candle": 1796256000000,
+  "candle": 1796342400000,
   "level": "touch"
  },
  "BTCUSDT|1d|squeeze": false,
@@ -37,62 +37,62 @@
  },
  "advice|BTCUSDT|1h": {
   "rating": "watch_buy",
-  "candle": 1796335200000,
+  "candle": 1796338800000,
   "watch_candle": 1796335200000
  },
  "advice|BTCUSDT|4h": {
   "rating": "watch_buy",
-  "candle": 1796313600000,
+  "candle": 1796328000000,
   "watch_candle": 1796270400000
  },
  "advice|BTCUSDT|1d": {
   "rating": "watch_buy",
-  "candle": 1796169600000,
+  "candle": 1796256000000,
   "watch_candle": 1795392000000
  },
  "advice|ETHUSDT|1h": {
   "rating": "sell",
-  "candle": 1796335200000,
+  "candle": 1796338800000,
   "watch_candle": 1796317200000
  },
  "advice|ETHUSDT|4h": {
-  "rating": "watch_buy",
-  "candle": 1796313600000,
+  "rating": "buy",
+  "candle": 1796328000000,
   "watch_candle": 1796284800000
  },
  "advice|ETHUSDT|1d": {
   "rating": "watch_buy",
-  "candle": 1796169600000,
+  "candle": 1796256000000,
   "watch_candle": 1795392000000
  },
  "advice|SOLUSDT|1h": {
   "rating": "sell",
-  "candle": 1796335200000,
+  "candle": 1796338800000,
   "watch_candle": 1796317200000
  },
  "advice|SOLUSDT|4h": {
   "rating": "watch_buy",
-  "candle": 1796313600000,
+  "candle": 1796328000000,
   "watch_candle": 1796284800000
  },
  "advice|SOLUSDT|1d": {
   "rating": "strong_sell",
-  "candle": 1796169600000,
+  "candle": 1796256000000,
   "watch_candle": 1795478400000
  },
  "advice|SUIUSDT|1h": {
-  "rating": "sell",
-  "candle": 1796335200000,
+  "rating": "strong_sell",
+  "candle": 1796338800000,
   "watch_candle": 1796313600000
  },
  "advice|SUIUSDT|4h": {
-  "rating": "watch_buy",
-  "candle": 1796313600000,
+  "rating": "buy",
+  "candle": 1796328000000,
   "watch_candle": 1796284800000
  },
  "advice|SUIUSDT|1d": {
-  "rating": "sell",
-  "candle": 1796169600000,
+  "rating": "strong_sell",
+  "candle": 1796256000000,
   "watch_candle": 1795478400000
  },
  "SOLUSDT|4h|lower": {
