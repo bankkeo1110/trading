@@ -1,47 +1,47 @@
 {
- "resolved": 335,
- "pending": 23,
+ "resolved": 343,
+ "pending": 15,
  "skipped": 0,
  "overall": {
-  "n": 335,
-  "win": 185,
-  "loss": 136,
+  "n": 343,
+  "win": 187,
+  "loss": 142,
   "expired": 14,
-  "win_rate": 0.576,
-  "avg_pnl": 0.07
+  "win_rate": 0.568,
+  "avg_pnl": 0.02
  },
  "by_symbol": {
   "BTC": {
-   "n": 88,
-   "win": 48,
-   "loss": 36,
+   "n": 91,
+   "win": 49,
+   "loss": 38,
    "expired": 4,
-   "win_rate": 0.571,
-   "avg_pnl": -0.14
+   "win_rate": 0.563,
+   "avg_pnl": -0.18
   },
   "ETH": {
-   "n": 86,
-   "win": 50,
+   "n": 87,
+   "win": 51,
    "loss": 33,
    "expired": 3,
-   "win_rate": 0.602,
-   "avg_pnl": -0.06
+   "win_rate": 0.607,
+   "avg_pnl": -0.0
   },
   "SOL": {
-   "n": 84,
+   "n": 85,
    "win": 40,
-   "loss": 40,
+   "loss": 41,
    "expired": 4,
-   "win_rate": 0.5,
-   "avg_pnl": 0.14
+   "win_rate": 0.494,
+   "avg_pnl": 0.1
   },
   "SUI": {
-   "n": 77,
+   "n": 80,
    "win": 47,
-   "loss": 27,
+   "loss": 30,
    "expired": 3,
-   "win_rate": 0.635,
-   "avg_pnl": 0.4
+   "win_rate": 0.61,
+   "avg_pnl": 0.19
   }
  },
  "by_tf": {
@@ -54,12 +54,12 @@
    "avg_pnl": -2.34
   },
   "1h": {
-   "n": 251,
-   "win": 145,
-   "loss": 100,
+   "n": 259,
+   "win": 147,
+   "loss": 106,
    "expired": 6,
-   "win_rate": 0.592,
-   "avg_pnl": 0.29
+   "win_rate": 0.581,
+   "avg_pnl": 0.22
   },
   "4h": {
    "n": 69,
@@ -72,20 +72,20 @@
  },
  "by_rating": {
   "buy": {
-   "n": 95,
-   "win": 30,
+   "n": 97,
+   "win": 32,
    "loss": 53,
    "expired": 12,
-   "win_rate": 0.361,
-   "avg_pnl": -1.64
+   "win_rate": 0.376,
+   "avg_pnl": -1.5
   },
   "sell": {
-   "n": 91,
+   "n": 92,
    "win": 54,
-   "loss": 37,
+   "loss": 38,
    "expired": 0,
-   "win_rate": 0.593,
-   "avg_pnl": 0.51
+   "win_rate": 0.587,
+   "avg_pnl": 0.45
   },
   "strong_buy": {
    "n": 9,
@@ -96,56 +96,56 @@
    "avg_pnl": 0.34
   },
   "strong_sell": {
-   "n": 140,
+   "n": 145,
    "win": 96,
-   "loss": 42,
+   "loss": 47,
    "expired": 2,
-   "win_rate": 0.696,
-   "avg_pnl": 0.93
+   "win_rate": 0.671,
+   "avg_pnl": 0.75
   }
  },
  "by_kind": {
   "reversal": {
-   "n": 110,
-   "win": 51,
+   "n": 112,
+   "win": 53,
    "loss": 45,
    "expired": 14,
-   "win_rate": 0.531,
-   "avg_pnl": -0.98
+   "win_rate": 0.541,
+   "avg_pnl": -0.87
   },
   "trend": {
-   "n": 225,
+   "n": 231,
    "win": 134,
-   "loss": 91,
+   "loss": 97,
    "expired": 0,
-   "win_rate": 0.596,
-   "avg_pnl": 0.59
+   "win_rate": 0.58,
+   "avg_pnl": 0.45
   }
  },
  "by_score": {
   "20-34": {
-   "n": 112,
-   "win": 53,
+   "n": 114,
+   "win": 55,
    "loss": 54,
    "expired": 5,
-   "win_rate": 0.495,
-   "avg_pnl": -0.72
+   "win_rate": 0.505,
+   "avg_pnl": -0.62
   },
   "35-49": {
-   "n": 74,
+   "n": 75,
    "win": 31,
-   "loss": 36,
+   "loss": 37,
    "expired": 7,
-   "win_rate": 0.463,
-   "avg_pnl": -0.38
+   "win_rate": 0.456,
+   "avg_pnl": -0.45
   },
   "50-64": {
-   "n": 130,
+   "n": 135,
    "win": 87,
-   "loss": 43,
+   "loss": 48,
    "expired": 0,
-   "win_rate": 0.669,
-   "avg_pnl": 0.8
+   "win_rate": 0.644,
+   "avg_pnl": 0.6
   },
   "65+": {
    "n": 19,
@@ -158,12 +158,12 @@
  },
  "by_params": {
   "7817b218": {
-   "n": 296,
-   "win": 163,
-   "loss": 119,
+   "n": 304,
+   "win": 165,
+   "loss": 125,
    "expired": 14,
-   "win_rate": 0.578,
-   "avg_pnl": 0.02
+   "win_rate": 0.569,
+   "avg_pnl": -0.04
   },
   "cũ": {
    "n": 39,
@@ -177,20 +177,20 @@
  "indicators": {
   "ADX/DI": {
    "agree": {
-    "n": 199,
+    "n": 205,
     "win": 117,
-    "loss": 80,
+    "loss": 86,
     "expired": 2,
-    "win_rate": 0.594,
-    "avg_pnl": 0.62
+    "win_rate": 0.576,
+    "avg_pnl": 0.47
    },
    "against": {
-    "n": 107,
-    "win": 48,
+    "n": 109,
+    "win": 50,
     "loss": 47,
     "expired": 12,
-    "win_rate": 0.505,
-    "avg_pnl": -1.02
+    "win_rate": 0.515,
+    "avg_pnl": -0.9
    },
    "neutral": {
     "n": 29,
@@ -203,12 +203,12 @@
   },
   "Bollinger": {
    "agree": {
-    "n": 61,
+    "n": 62,
     "win": 26,
-    "loss": 32,
+    "loss": 33,
     "expired": 3,
-    "win_rate": 0.448,
-    "avg_pnl": -1.08
+    "win_rate": 0.441,
+    "avg_pnl": -1.13
    },
    "against": {
     "n": 71,
@@ -219,30 +219,30 @@
     "avg_pnl": 1.08
    },
    "neutral": {
-    "n": 203,
-    "win": 113,
-    "loss": 81,
+    "n": 210,
+    "win": 115,
+    "loss": 86,
     "expired": 9,
-    "win_rate": 0.582,
-    "avg_pnl": 0.07
+    "win_rate": 0.572,
+    "avg_pnl": 0.0
    }
   },
   "EMA 20/50/200": {
    "agree": {
-    "n": 227,
+    "n": 233,
     "win": 135,
-    "loss": 91,
+    "loss": 97,
     "expired": 1,
-    "win_rate": 0.597,
-    "avg_pnl": 0.6
+    "win_rate": 0.582,
+    "avg_pnl": 0.46
    },
    "against": {
-    "n": 108,
-    "win": 50,
+    "n": 110,
+    "win": 52,
     "loss": 45,
     "expired": 13,
-    "win_rate": 0.526,
-    "avg_pnl": -1.03
+    "win_rate": 0.536,
+    "avg_pnl": -0.91
    },
    "neutral": {
     "n": 0,
@@ -255,20 +255,20 @@
   },
   "Khung 1d": {
    "agree": {
-    "n": 174,
+    "n": 180,
     "win": 111,
-    "loss": 61,
+    "loss": 67,
     "expired": 2,
-    "win_rate": 0.645,
-    "avg_pnl": 0.52
+    "win_rate": 0.624,
+    "avg_pnl": 0.35
    },
    "against": {
-    "n": 58,
-    "win": 29,
+    "n": 60,
+    "win": 31,
     "loss": 29,
     "expired": 0,
-    "win_rate": 0.5,
-    "avg_pnl": -0.35
+    "win_rate": 0.517,
+    "avg_pnl": -0.16
    },
    "neutral": {
     "n": 80,
@@ -297,56 +297,56 @@
     "avg_pnl": -0.37
    },
    "neutral": {
-    "n": 246,
-    "win": 133,
-    "loss": 106,
+    "n": 254,
+    "win": 135,
+    "loss": 112,
     "expired": 7,
-    "win_rate": 0.556,
-    "avg_pnl": -0.05
+    "win_rate": 0.547,
+    "avg_pnl": -0.11
    }
   },
   "MACD": {
    "agree": {
-    "n": 132,
-    "win": 73,
+    "n": 134,
+    "win": 75,
     "loss": 54,
     "expired": 5,
-    "win_rate": 0.575,
-    "avg_pnl": 0.49
+    "win_rate": 0.581,
+    "avg_pnl": 0.56
    },
    "against": {
-    "n": 138,
+    "n": 142,
     "win": 65,
-    "loss": 64,
+    "loss": 68,
     "expired": 9,
-    "win_rate": 0.504,
-    "avg_pnl": -0.83
+    "win_rate": 0.489,
+    "avg_pnl": -0.94
    },
    "neutral": {
-    "n": 65,
+    "n": 67,
     "win": 47,
-    "loss": 18,
+    "loss": 20,
     "expired": 0,
-    "win_rate": 0.723,
-    "avg_pnl": 1.15
+    "win_rate": 0.701,
+    "avg_pnl": 1.0
    }
   },
   "RSI": {
    "agree": {
-    "n": 223,
+    "n": 227,
     "win": 128,
-    "loss": 93,
+    "loss": 97,
     "expired": 2,
-    "win_rate": 0.579,
-    "avg_pnl": 0.29
+    "win_rate": 0.569,
+    "avg_pnl": 0.2
    },
    "against": {
-    "n": 111,
-    "win": 56,
-    "loss": 43,
+    "n": 115,
+    "win": 58,
+    "loss": 45,
     "expired": 12,
-    "win_rate": 0.566,
-    "avg_pnl": -0.38
+    "win_rate": 0.563,
+    "avg_pnl": -0.34
    },
    "neutral": {
     "n": 1,
@@ -359,20 +359,20 @@
   },
   "Stoch RSI": {
    "agree": {
-    "n": 139,
+    "n": 145,
     "win": 79,
-    "loss": 58,
+    "loss": 64,
     "expired": 2,
-    "win_rate": 0.577,
-    "avg_pnl": 0.1
+    "win_rate": 0.552,
+    "avg_pnl": -0.09
    },
    "against": {
-    "n": 56,
-    "win": 29,
+    "n": 58,
+    "win": 31,
     "loss": 23,
     "expired": 4,
-    "win_rate": 0.558,
-    "avg_pnl": 0.43
+    "win_rate": 0.574,
+    "avg_pnl": 0.59
    },
    "neutral": {
     "n": 140,
@@ -385,12 +385,12 @@
   },
   "Xác nhận đảo chiều": {
    "agree": {
-    "n": 104,
-    "win": 49,
+    "n": 106,
+    "win": 51,
     "loss": 41,
     "expired": 14,
-    "win_rate": 0.544,
-    "avg_pnl": -1.03
+    "win_rate": 0.554,
+    "avg_pnl": -0.91
    },
    "against": {
     "n": 0,
@@ -417,102 +417,6 @@
   "right_rate": 0.527
  },
  "recent_losses": [
-  {
-   "time": "2026-12-03 23:03",
-   "symbol": "SOLUSDT",
-   "tf": "4h",
-   "rating": "buy",
-   "score": 43,
-   "pnl_pct": -10.04,
-   "parts": [
-    "ADX/DI -3.3",
-    "EMA 20/50/200 -10",
-    "MACD -3.3",
-    "RSI -2.1",
-    "Stoch RSI +10",
-    "Bollinger +5",
-    "Khối lượng +5",
-    "Xác nhận đảo chiều +50",
-    "Khung 1d -8"
-   ]
-  },
-  {
-   "time": "2026-12-03 23:03",
-   "symbol": "SUIUSDT",
-   "tf": "4h",
-   "rating": "buy",
-   "score": 47,
-   "pnl_pct": -11.27,
-   "parts": [
-    "EMA 20/50/200 -5",
-    "MACD -1.7",
-    "RSI -0.5",
-    "Stoch RSI +10",
-    "Khối lượng +2.5",
-    "Xác nhận đảo chiều +50",
-    "Khung 1d -8"
-   ]
-  },
-  {
-   "time": "2026-12-04 02:00",
-   "symbol": "ETHUSDT",
-   "tf": "1h",
-   "rating": "strong_sell",
-   "score": -64,
-   "pnl_pct": -2.67,
-   "parts": [
-    "ADX/DI -15",
-    "EMA 20/50/200 -30",
-    "RSI -1.5",
-    "Stoch RSI -10",
-    "Khung 1d -8"
-   ]
-  },
-  {
-   "time": "2026-12-04 02:00",
-   "symbol": "SOLUSDT",
-   "tf": "1h",
-   "rating": "strong_sell",
-   "score": -55,
-   "pnl_pct": -2.94,
-   "parts": [
-    "ADX/DI -15",
-    "EMA 20/50/200 -30",
-    "MACD +10",
-    "RSI -1.6",
-    "Stoch RSI -10",
-    "Khung 1d -8"
-   ]
-  },
-  {
-   "time": "2026-12-04 02:00",
-   "symbol": "SUIUSDT",
-   "tf": "1h",
-   "rating": "sell",
-   "score": -44,
-   "pnl_pct": -3.33,
-   "parts": [
-    "ADX/DI -15",
-    "EMA 20/50/200 -30",
-    "MACD +10",
-    "RSI -1",
-    "Khung 1d -8"
-   ]
-  },
-  {
-   "time": "2026-12-04 03:03",
-   "symbol": "SUIUSDT",
-   "tf": "1h",
-   "rating": "strong_sell",
-   "score": -50,
-   "pnl_pct": -3.37,
-   "parts": [
-    "ADX/DI -10",
-    "EMA 20/50/200 -30",
-    "RSI -2.1",
-    "Khung 1d -8"
-   ]
-  },
   {
    "time": "2026-12-04 07:02",
    "symbol": "ETHUSDT",
@@ -576,6 +480,54 @@
     "MACD +10",
     "RSI -1.3",
     "Xác nhận đảo chiều +50",
+    "Khung 1d -8"
+   ]
+  },
+  {
+   "time": "2026-12-06 02:01",
+   "symbol": "SUIUSDT",
+   "tf": "1h",
+   "rating": "sell",
+   "score": -47,
+   "pnl_pct": -5.6,
+   "parts": [
+    "ADX/DI -15",
+    "EMA 20/50/200 -30",
+    "MACD +10",
+    "RSI -1.1",
+    "Stoch RSI -3",
+    "Khung 1d -8"
+   ]
+  },
+  {
+   "time": "2026-12-06 03:03",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "rating": "strong_sell",
+   "score": -56,
+   "pnl_pct": -5.2,
+   "parts": [
+    "ADX/DI -15",
+    "EMA 20/50/200 -30",
+    "MACD +10",
+    "RSI -2.6",
+    "Stoch RSI -10",
+    "Khung 1d -8"
+   ]
+  },
+  {
+   "time": "2026-12-06 04:01",
+   "symbol": "SUIUSDT",
+   "tf": "1h",
+   "rating": "strong_sell",
+   "score": -54,
+   "pnl_pct": -5.16,
+   "parts": [
+    "ADX/DI -15",
+    "EMA 20/50/200 -30",
+    "MACD +10",
+    "RSI -0.9",
+    "Stoch RSI -10",
     "Khung 1d -8"
    ]
   },
@@ -653,6 +605,53 @@
     "EMA 20/50/200 -30",
     "RSI -1.1",
     "Stoch RSI -3",
+    "Khung 1d -8"
+   ]
+  },
+  {
+   "time": "2026-12-06 09:04",
+   "symbol": "SOLUSDT",
+   "tf": "1h",
+   "rating": "strong_sell",
+   "score": -55,
+   "pnl_pct": -3.96,
+   "parts": [
+    "ADX/DI -15",
+    "EMA 20/50/200 -30",
+    "MACD +10",
+    "RSI +1.4",
+    "Stoch RSI -3",
+    "Bollinger -10",
+    "Khung 1d -8"
+   ]
+  },
+  {
+   "time": "2026-12-06 10:01",
+   "symbol": "SUIUSDT",
+   "tf": "1h",
+   "rating": "strong_sell",
+   "score": -56,
+   "pnl_pct": -4.22,
+   "parts": [
+    "ADX/DI -15",
+    "EMA 20/50/200 -30",
+    "RSI +0.1",
+    "Stoch RSI -3",
+    "Khung 1d -8"
+   ]
+  },
+  {
+   "time": "2026-12-06 13:04",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "rating": "strong_sell",
+   "score": -64,
+   "pnl_pct": -3.6,
+   "parts": [
+    "ADX/DI -15",
+    "EMA 20/50/200 -30",
+    "RSI -0.7",
+    "Stoch RSI -10",
     "Khung 1d -8"
    ]
   }
