@@ -1,6 +1,6 @@
 {
  "resolved": 326,
- "pending": 26,
+ "pending": 25,
  "skipped": 0,
  "overall": {
   "n": 326,
@@ -411,10 +411,10 @@
   }
  },
  "watch": {
-  "n": 89,
-  "right": 45,
+  "n": 90,
+  "right": 46,
   "wrong": 44,
-  "right_rate": 0.506
+  "right_rate": 0.511
  },
  "recent_losses": [
   {
