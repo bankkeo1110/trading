@@ -3,8 +3,8 @@
   {
    "symbol": "BTCUSDT",
    "tf": "1h",
-   "candle": 1796587200000,
-   "price": 46786.2,
+   "candle": 1796590800000,
+   "price": 46526.47,
    "parts": [
     {
      "name": "ADX/DI",
@@ -23,23 +23,23 @@
     },
     {
      "name": "RSI",
-     "points": 3.3,
-     "note": "RSI 63: nghiêng mua"
+     "points": 2.6,
+     "note": "RSI 60: nghiêng mua"
     },
     {
      "name": "Stoch RSI",
-     "points": 0,
-     "note": "K 79: trung tính"
+     "points": -3,
+     "note": "K 81: vùng quá mua"
     },
     {
      "name": "Bollinger",
-     "points": -5,
-     "note": "giá gần BB trên"
+     "points": 0,
+     "note": "giá trong dải (%B 0.76)"
     },
     {
      "name": "Khối lượng",
      "points": 0,
-     "note": "khối lượng bình thường (1.0 lần TB20)"
+     "note": "khối lượng bình thường (0.5 lần TB20)"
     },
     {
      "name": "Khung 1d",
@@ -51,16 +51,16 @@
    "zone": 0,
    "in_zone": false,
    "ema_trend": -1,
-   "atr": 902.1115026575766,
-   "rsi": 63.185800803875175,
-   "adx": 29.72273182685989,
+   "atr": 860.6942524481165,
+   "rsi": 60.25802286636305,
+   "adx": 29.935923662925514,
    "swing_low": 44849.57,
    "swing_high": 47314.31,
-   "score": -20,
-   "rating": "sell",
-   "sl": 48139.36725398636,
-   "tp1": 45433.03274601363,
-   "tp2": 44079.86549202727
+   "score": -18,
+   "rating": "neutral",
+   "sl": 46526.47,
+   "tp1": 46526.47,
+   "tp2": 46526.47
   },
   {
    "symbol": "BTCUSDT",
@@ -194,8 +194,8 @@
   {
    "symbol": "ETHUSDT",
    "tf": "1h",
-   "candle": 1796587200000,
-   "price": 1452.12,
+   "candle": 1796590800000,
+   "price": 1440.74,
    "parts": [
     {
      "name": "ADX/DI",
@@ -214,23 +214,23 @@
     },
     {
      "name": "RSI",
-     "points": 3.3,
-     "note": "RSI 63: nghiêng mua"
+     "points": 2.2,
+     "note": "RSI 59: nghiêng mua"
     },
     {
      "name": "Stoch RSI",
-     "points": -3,
-     "note": "K 81: vùng quá mua"
+     "points": -10,
+     "note": "K 70 cắt xuống D từ vùng quá mua"
     },
     {
      "name": "Bollinger",
-     "points": -5,
-     "note": "giá gần BB trên"
+     "points": 0,
+     "note": "giá trong dải (%B 0.73)"
     },
     {
      "name": "Khối lượng",
      "points": 0,
-     "note": "khối lượng bình thường (1.1 lần TB20)"
+     "note": "khối lượng bình thường (0.7 lần TB20)"
     },
     {
      "name": "Khung 1d",
@@ -242,16 +242,16 @@
    "zone": 0,
    "in_zone": false,
    "ema_trend": -1,
-   "atr": 26.35058157537554,
-   "rsi": 63.06323819868458,
-   "adx": 32.85016872294833,
+   "atr": 25.344825748075145,
+   "rsi": 58.66006347134824,
+   "adx": 33.26602882101626,
    "swing_low": 1401.88,
    "swing_high": 1464.74,
-   "score": -18,
-   "rating": "neutral",
-   "sl": 1452.12,
-   "tp1": 1452.12,
-   "tp2": 1452.12
+   "score": -21,
+   "rating": "sell",
+   "sl": 1478.7572386221127,
+   "tp1": 1402.7227613778873,
+   "tp2": 1364.7055227557746
   },
   {
    "symbol": "ETHUSDT",
@@ -385,8 +385,8 @@
   {
    "symbol": "SOLUSDT",
    "tf": "1h",
-   "candle": 1796587200000,
-   "price": 62.26,
+   "candle": 1796590800000,
+   "price": 61.54,
    "parts": [
     {
      "name": "ADX/DI",
@@ -405,23 +405,23 @@
     },
     {
      "name": "RSI",
-     "points": 3.8,
-     "note": "RSI 65: nghiêng mua"
+     "points": 2.3,
+     "note": "RSI 59: nghiêng mua"
     },
     {
      "name": "Stoch RSI",
      "points": 0,
-     "note": "K 70: trung tính"
+     "note": "K 60: trung tính"
     },
     {
      "name": "Bollinger",
-     "points": -5,
-     "note": "giá gần BB trên"
+     "points": 0,
+     "note": "giá trong dải (%B 0.71)"
     },
     {
      "name": "Khối lượng",
      "points": 0,
-     "note": "khối lượng bình thường (0.5 lần TB20)"
+     "note": "khối lượng bình thường (0.4 lần TB20)"
     },
     {
      "name": "Khung 1d",
@@ -433,16 +433,16 @@
    "zone": 0,
    "in_zone": false,
    "ema_trend": 0,
-   "atr": 1.1149382465713071,
-   "rsi": 65.13198282121544,
-   "adx": 32.544802518290815,
-   "swing_low": 59.85,
+   "atr": 1.0888712289447817,
+   "rsi": 59.179707796233956,
+   "adx": 32.85084213695772,
+   "swing_low": 59.92,
    "swing_high": 63.0,
-   "score": 6,
+   "score": 9,
    "rating": "neutral",
-   "sl": 62.26,
-   "tp1": 62.26,
-   "tp2": 62.26
+   "sl": 61.54,
+   "tp1": 61.54,
+   "tp2": 61.54
   },
   {
    "symbol": "SOLUSDT",
@@ -571,13 +571,13 @@
   {
    "symbol": "SUIUSDT",
    "tf": "1h",
-   "candle": 1796587200000,
-   "price": 0.5948,
+   "candle": 1796590800000,
+   "price": 0.5887,
    "parts": [
     {
      "name": "ADX/DI",
      "points": 10,
-     "note": "ADX 23: xu hướng tăng vừa"
+     "note": "ADX 22: xu hướng tăng vừa"
     },
     {
      "name": "EMA 20/50/200",
@@ -591,23 +591,23 @@
     },
     {
      "name": "RSI",
-     "points": 3.0,
-     "note": "RSI 62: nghiêng mua"
+     "points": 1.6,
+     "note": "RSI 56: nghiêng mua"
     },
     {
      "name": "Stoch RSI",
      "points": 0,
-     "note": "K 66: trung tính"
+     "note": "K 58: trung tính"
     },
     {
      "name": "Bollinger",
      "points": 0,
-     "note": "giá trong dải (%B 0.79)"
+     "note": "giá trong dải (%B 0.65)"
     },
     {
      "name": "Khối lượng",
      "points": 0,
-     "note": "khối lượng bình thường (0.4 lần TB20)"
+     "note": "khối lượng bình thường (0.3 lần TB20)"
     },
     {
      "name": "Khung 1d",
@@ -619,16 +619,16 @@
    "zone": 0,
    "in_zone": false,
    "ema_trend": 0,
-   "atr": 0.010867110665624425,
-   "rsi": 61.80367989948422,
-   "adx": 22.732027137960092,
-   "swing_low": 0.5766,
+   "atr": 0.010540888475221197,
+   "rsi": 56.30010216355428,
+   "adx": 22.33776272012269,
+   "swing_low": 0.5787,
    "swing_high": 0.6034,
-   "score": 5,
+   "score": 4,
    "rating": "neutral",
-   "sl": 0.5948,
-   "tp1": 0.5948,
-   "tp2": 0.5948
+   "sl": 0.5887,
+   "tp1": 0.5887,
+   "tp2": 0.5887
   },
   {
    "symbol": "SUIUSDT",
@@ -761,7 +761,7 @@
    "rating": "watch_buy"
   },
   "ETHUSDT": {
-   "score": -5,
+   "score": -6,
    "rating": "watch_buy"
   },
   "SOLUSDT": {
