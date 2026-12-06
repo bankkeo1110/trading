@@ -1,5 +1,35 @@
 [
  {
+  "time": "2026-12-07 04:14",
+  "ok": true,
+  "error": "",
+  "report": "Tổng quan: 343 lệnh đã chấm, win_rate 56,8% (187 đúng, 142 sai, 14 hết hạn), cao hơn mức hoà vốn 50% nhưng pnl trung bình chỉ +0,02%. Edge còn mỏng và chưa chắc chắn. CANH MUA/BÁN đúng 52,7% (93 lệnh), gần như tung đồng xu.\n\nNhóm tốt: strong_sell 67,1% (n=145, +0,75%); điểm 50-64 đạt 64,4% (+0,6%); điểm 65+ đạt 82,4% nhưng chỉ 19 lệnh, mới là dấu hiệu. Lệnh thuận xu hướng (trend) 58%, +0,45%. ETH 60,7% và SUI 61% khá hơn. Khung 1h 58,1% (n=259).\n\nNhóm kém: rating \"buy\" chỉ 37,6% (n=97, −1,5%). Đây chủ yếu là lệnh đảo chiều bắt đáy: reversal có pnl −0,87% và 14 lệnh hết hạn. Điểm 20-34 (50,5%, −0,62%) và 35-49 (45,6%, −0,45%) không có lợi thế. SOL 49,4%. Khung 1d chỉ 15 lệnh (pnl −2,34%) nên chưa kết luận được. strong_buy chỉ 9 lệnh nên cũng chưa kết luận được.\n\nChỉ báo: Bollinger cùng chiều lệnh lại thua nhiều (44,1%, −1,13%, n=62), còn ngược chiều thắng 66,7% (n=71), tức là bot đang đuổi theo giá đã chạy xa. Khối lượng cùng chiều tốt (67,6%, n=78). Khung 1d cùng chiều 62,4%. MACD ngược chiều chỉ 48,9% (n=142). \"Xác nhận đảo chiều\" cho −0,91% trung bình.\n\nLệnh thua gần đây: (1) các lệnh buy 4h/1h có +50 xác nhận đảo chiều nhưng EMA, ADX và khung 1d đều giảm, nên là bắt đáy ngược xu hướng lớn; (2) cụm lệnh sell/strong_sell ngày 06/12 đều có ADX −15 và EMA −30 đã giảm sẵn, rồi giá hồi mạnh làm cả 4 coin cùng thua. Đây là một sự kiện tương quan chứ không phải nhiều lỗi độc lập.\n\nLời khuyên: ưu tiên tín hiệu điểm ≥50, thuận xu hướng 1d. Hạn chế mua đảo chiều khi EMA và 1d còn giảm. Không mở nhiều coin cùng chiều cùng lúc vì chúng tương quan cao. Tín hiệu điểm dưới 35 chỉ nên coi là tham khảo.",
+  "changes": [
+   {
+    "param": "w_confirm",
+    "old": 1,
+    "new": 0.7,
+    "reason": "Lệnh reversal có pnl trung bình −0,87% (n=112, 14 hết hạn), rating buy chỉ thắng 37,6% (n=97). Các lệnh buy thua gần đây đều dựa vào +50 xác nhận đảo chiều dù EMA/ADX/1d đang giảm. Giảm trọng số để lệnh bắt đáy ngược xu hướng khó đạt ngưỡng hơn."
+   },
+   {
+    "param": "weak",
+    "old": 20,
+    "new": 26.0,
+    "reason": "Điểm 20-34 thắng 50,5% (−0,62%, n=114) và 35-49 thắng 45,6% (−0,45%, n=75), còn 50-64 thắng 64,4% (+0,6%). Nâng ngưỡng weak lên 26 (+30%) để loại bớt tín hiệu yếu nhất mà vẫn giữ weak < strong."
+   },
+   {
+    "param": "w_bb",
+    "old": 1,
+    "new": 0.7,
+    "reason": "Bollinger cùng chiều lệnh thắng 44,1% (−1,13%, n=62), còn ngược chiều thắng 66,7% (+1,08%, n=71). Chỉ báo này đang cộng điểm cho lệnh đuổi giá, nên giảm trọng số 30%."
+   }
+  ],
+  "rejected": [],
+  "resolved": 343,
+  "params_id": "7817b218",
+  "summary": "Đã chấm 343 tín hiệu: 187 đúng, 142 sai, 14 hết hạn (tỉ lệ đúng 57%, lãi/lỗ TB 0.02%).\nTheo khung: 1d 47% (15), 1h 58% (259), 4h 54% (69)\nTheo coin: BTC 56% (91), ETH 61% (87), SOL 49% (85), SUI 61% (80)\nCanh mua/bán: 49/93 đi đúng hướng sau 12 nến.\nĐang chờ kết quả: 20."
+ },
+ {
   "time": "2026-11-30 04:15",
   "ok": true,
   "error": "",
