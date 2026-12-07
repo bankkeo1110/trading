@@ -31737,7 +31737,10 @@
   "time": "2026-12-07 01:02",
   "sl": 63.671545663558284,
   "tp1": 59.98845433644171,
-  "tp2": 58.14690867288343
+  "tp2": 58.14690867288343,
+  "outcome": "win",
+  "bars": 23,
+  "pnl_pct": 2.98
  },
  {
   "symbol": "BTCUSDT",
@@ -33008,5 +33011,70 @@
   "sl": 64.8490146248897,
   "tp1": 57.830985375110295,
   "tp2": 54.321970750220586
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tf": "1h",
+  "candle": 1796659200000,
+  "price": 59.97,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -10,
+    "note": "ADX 22: xu hướng giảm vừa"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 trên EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": -10,
+    "note": "MACD dưới đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -2.2,
+    "note": "RSI 41: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 10,
+    "note": "K 7 cắt lên D từ vùng quá bán"
+   },
+   {
+    "name": "Bollinger",
+    "points": 10,
+    "note": "giá ở BB dưới"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (1.4 lần TB20)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 1.0264793872177294,
+  "rsi": 41.397491255248006,
+  "adx": 22.184010235580388,
+  "swing_low": 59.94,
+  "swing_high": 62.97,
+  "score": -20,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1796662842,
+  "time": "2026-12-08 00:00",
+  "sl": 61.50971908082659,
+  "tp1": 58.430280919173406,
+  "tp2": 56.89056183834681
  }
 ]
