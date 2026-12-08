@@ -1,41 +1,5 @@
 [
  {
-  "symbol": "SUIUSDT",
-  "tf": "1h",
-  "candle": 1796076000000,
-  "price": 0.6661,
-  "mid": 0.65337,
-  "upper": 0.6651330098189197,
-  "lower": 0.6416069901810804,
-  "pctb": 1.0411030083272168,
-  "rsi": 60.99198150008344,
-  "side": "upper",
-  "level": "touch",
-  "squeeze": false,
-  "ts": 1796079416,
-  "time": "2026-12-01 05:56",
-  "confluence": [],
-  "type": "band"
- },
- {
-  "symbol": "SUIUSDT",
-  "tf": "1h",
-  "candle": 1796079600000,
-  "price": 0.665,
-  "mid": 0.653655,
-  "upper": 0.6661295300512684,
-  "lower": 0.6411804699487316,
-  "pctb": 0.9547265489510959,
-  "rsi": 60.18754883848071,
-  "side": "upper",
-  "level": "near",
-  "squeeze": false,
-  "ts": 1796079730,
-  "time": "2026-12-01 06:02",
-  "confluence": [],
-  "type": "band"
- },
- {
   "symbol": "SOLUSDT",
   "tf": "1h",
   "candle": 1796079600000,
@@ -9891,5 +9855,44 @@
   "time": "2026-12-08 23:08",
   "confluence": [],
   "type": "squeeze"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "candle": 1796749200000,
+  "price": 46342.96,
+  "mid": 47234.038,
+  "upper": 48235.46690328969,
+  "lower": 46232.60909671031,
+  "pctb": 0.055096723755020637,
+  "rsi": 37.34499880886641,
+  "side": "lower",
+  "level": "near",
+  "squeeze": false,
+  "ts": 1796749261,
+  "time": "2026-12-09 00:01",
+  "confluence": [],
+  "type": "band"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "candle": 1796749200000,
+  "price": 1410.86,
+  "mid": 1438.21,
+  "upper": 1468.2455549307815,
+  "lower": 1408.1744450692186,
+  "pctb": 0.044706264574940265,
+  "rsi": 35.318221496778676,
+  "side": "lower",
+  "level": "near",
+  "squeeze": false,
+  "ts": 1796749261,
+  "time": "2026-12-09 00:01",
+  "confluence": [
+   "1h",
+   "1d"
+  ],
+  "type": "band"
  }
 ]
