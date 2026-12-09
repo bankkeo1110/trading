@@ -31551,7 +31551,10 @@
   "time": "2026-12-06 23:01",
   "sl": 39716.40121618471,
   "tp1": 49766.276351445864,
-  "tp2": 53115.68270289173
+  "tp2": 53115.68270289173,
+  "outcome": "win",
+  "bars": 18,
+  "pnl_pct": 7.22
  },
  {
   "symbol": "SOLUSDT",
@@ -31952,7 +31955,10 @@
   "time": "2026-12-07 07:01",
   "sl": 1520.8230384886258,
   "tp1": 1343.0969615113743,
-  "tp2": 1254.2339230227485
+  "tp2": 1254.2339230227485,
+  "outcome": "loss",
+  "bars": 16,
+  "pnl_pct": -6.21
  },
  {
   "symbol": "ETHUSDT",
@@ -32285,7 +32291,10 @@
   "time": "2026-12-07 11:00",
   "sl": 39743.62867353378,
   "tp1": 50330.41397939866,
-  "tp2": 53460.82795879732
+  "tp2": 53460.82795879732,
+  "outcome": "win",
+  "bars": 15,
+  "pnl_pct": 6.63
  },
  {
   "symbol": "SOLUSDT",
@@ -32480,7 +32489,10 @@
   "time": "2026-12-07 15:00",
   "sl": 50900.13544265007,
   "tp1": 44858.18455734994,
-  "tp2": 41837.20911469987
+  "tp2": 41837.20911469987,
+  "outcome": "loss",
+  "bars": 14,
+  "pnl_pct": -6.31
  },
  {
   "symbol": "ETHUSDT",
@@ -32691,7 +32703,10 @@
   "time": "2026-12-07 19:03",
   "sl": 50565.90183963025,
   "tp1": 44632.73816036975,
-  "tp2": 41666.15632073951
+  "tp2": 41666.15632073951,
+  "outcome": "loss",
+  "bars": 13,
+  "pnl_pct": -6.23
  },
  {
   "symbol": "SUIUSDT",
@@ -33155,7 +33170,10 @@
   "time": "2026-12-08 03:02",
   "sl": 50531.98209636279,
   "tp1": 44774.6979036372,
-  "tp2": 41896.05580727441
+  "tp2": 41896.05580727441,
+  "outcome": "loss",
+  "bars": 11,
+  "pnl_pct": -6.04
  },
  {
   "symbol": "ETHUSDT",
@@ -33421,7 +33439,10 @@
   "time": "2026-12-08 23:03",
   "sl": 61.7742163730718,
   "tp1": 55.765783626928204,
-  "tp2": 52.761567253856406
+  "tp2": 52.761567253856406,
+  "outcome": "loss",
+  "bars": 6,
+  "pnl_pct": -5.11
  },
  {
   "symbol": "SUIUSDT",
@@ -33619,7 +33640,10 @@
   "time": "2026-12-09 07:04",
   "sl": 62.614706974778905,
   "tp1": 56.7852930252211,
-  "tp2": 53.87058605044219
+  "tp2": 53.87058605044219,
+  "outcome": "loss",
+  "bars": 4,
+  "pnl_pct": -4.88
  },
  {
   "symbol": "SUIUSDT",
@@ -33885,7 +33909,10 @@
   "time": "2026-12-09 19:04",
   "sl": 50837.15898650431,
   "tp1": 46327.981013495686,
-  "tp2": 44073.392026991365
+  "tp2": 44073.392026991365,
+  "outcome": "loss",
+  "bars": 1,
+  "pnl_pct": -4.64
  },
  {
   "symbol": "BTCUSDT",
@@ -34029,5 +34056,75 @@
   "sl": 63.685425933856344,
   "tp1": 61.683722198430985,
   "tp2": 60.43744439686197
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "candle": 1796828400000,
+  "price": 1527.06,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 5.0,
+    "note": "ADX 23: xu hướng tăng vừa — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 5.0,
+    "note": "xu hướng lẫn lộn (giá trên EMA200, EMA20 trên EMA50) — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "MACD",
+    "points": 10.0,
+    "note": "MACD trên đường tín hiệu, động lượng tăng dần — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "RSI",
+    "points": -15,
+    "note": "RSI 76: quá mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": -3,
+    "note": "K 100: vùng quá mua"
+   },
+   {
+    "name": "Bollinger",
+    "points": -10,
+    "note": "giá ở BB trên"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 2.5,
+    "note": "nến tăng với khối lượng gấp 3.7 lần TB20 — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": 0,
+    "note": "chưa có — chờ nến giảm đóng dưới đáy nến trước, hoặc RSI quay xuống"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": -1,
+  "in_zone": true,
+  "ema_trend": 0,
+  "atr": 19.632179494334277,
+  "rsi": 76.18694121128073,
+  "adx": 22.871481782630784,
+  "swing_low": 1413.12,
+  "swing_high": 1541.74,
+  "score": -14,
+  "rating": "watch_sell",
+  "type": "advice",
+  "ts": 1796832176,
+  "time": "2026-12-09 23:02",
+  "sl": 1527.06,
+  "tp1": 1527.06,
+  "tp2": 1527.06
  }
 ]
