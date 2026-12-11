@@ -10,7 +10,7 @@
   "level": "near"
  },
  "BTCUSDT|1d|squeeze": false,
- "ETHUSDT|1h|squeeze": true,
+ "ETHUSDT|1h|squeeze": false,
  "ETHUSDT|4h|squeeze": false,
  "ETHUSDT|1d|lower": {
   "candle": 1796688000000,
@@ -96,7 +96,7 @@
   "watch_candle": 1796342400000
  },
  "SOLUSDT|4h|lower": {
-  "candle": 1796947200000,
+  "candle": 1796961600000,
   "level": "near"
  },
  "BTCUSDT|1h|lower": {
