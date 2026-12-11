@@ -37,66 +37,66 @@
  },
  "advice|BTCUSDT|1h": {
   "rating": "strong_sell",
-  "candle": 1796940000000,
+  "candle": 1796943600000,
   "watch_candle": 1796835600000
  },
  "advice|BTCUSDT|4h": {
-  "rating": "sell",
-  "candle": 1796918400000,
+  "rating": "strong_sell",
+  "candle": 1796932800000,
   "watch_candle": 1796572800000
  },
  "advice|BTCUSDT|1d": {
-  "rating": "buy",
-  "candle": 1796774400000,
-  "watch_candle": 1795392000000
+  "rating": "watch_buy",
+  "candle": 1796860800000,
+  "watch_candle": 1796860800000
  },
  "advice|ETHUSDT|1h": {
   "rating": "sell",
-  "candle": 1796940000000,
+  "candle": 1796943600000,
   "watch_candle": 1796828400000
  },
  "advice|ETHUSDT|4h": {
   "rating": "sell",
-  "candle": 1796918400000,
+  "candle": 1796932800000,
   "watch_candle": 1796529600000
  },
  "advice|ETHUSDT|1d": {
-  "rating": "buy",
-  "candle": 1796774400000,
+  "rating": "watch_buy",
+  "candle": 1796860800000,
   "watch_candle": 1796601600000
  },
  "advice|SOLUSDT|1h": {
-  "rating": "sell",
-  "candle": 1796940000000,
-  "watch_candle": 1796846400000
+  "rating": "watch_buy",
+  "candle": 1796943600000,
+  "watch_candle": 1796943600000
  },
  "advice|SOLUSDT|4h": {
   "rating": "strong_sell",
-  "candle": 1796918400000,
+  "candle": 1796932800000,
   "watch_candle": 1796529600000
  },
  "advice|SOLUSDT|1d": {
-  "rating": "buy",
-  "candle": 1796774400000,
-  "watch_candle": 1796342400000
+  "rating": "watch_buy",
+  "candle": 1796860800000,
+  "watch_candle": 1796860800000
  },
  "advice|SUIUSDT|1h": {
-  "rating": "sell",
-  "candle": 1796940000000,
-  "watch_candle": 1796472000000
+  "rating": "watch_buy",
+  "candle": 1796943600000,
+  "watch_candle": 1796943600000
  },
  "advice|SUIUSDT|4h": {
-  "rating": "sell",
-  "candle": 1796918400000,
+  "rating": "strong_sell",
+  "candle": 1796932800000,
   "watch_candle": 1796414400000
  },
  "advice|SUIUSDT|1d": {
   "rating": "watch_buy",
-  "candle": 1796774400000,
+  "candle": 1796860800000,
   "watch_candle": 1796342400000
  },
  "SOLUSDT|4h|lower": {
-  "candle": 1796932800000,
+  "candle": 1796947200000,
   "level": "near"
  },
  "BTCUSDT|1h|lower": {
@@ -104,11 +104,11 @@
   "level": "near"
  },
  "SOLUSDT|1h|lower": {
-  "candle": 1796943600000,
-  "level": "touch"
+  "candle": 1796947200000,
+  "level": "near"
  },
  "SUIUSDT|1h|lower": {
-  "candle": 1796943600000,
+  "candle": 1796947200000,
   "level": "touch"
  },
  "ETHUSDT|1h|lower": {
@@ -116,7 +116,7 @@
   "level": "touch"
  },
  "SUIUSDT|4h|lower": {
-  "candle": 1796932800000,
+  "candle": 1796947200000,
   "level": "touch"
  },
  "SOLUSDT|1h|upper": {

@@ -1,14 +1,14 @@
 {
- "resolved": 386,
- "pending": 19,
+ "resolved": 388,
+ "pending": 23,
  "skipped": 0,
  "overall": {
-  "n": 386,
-  "win": 209,
+  "n": 388,
+  "win": 211,
   "loss": 156,
   "expired": 21,
-  "win_rate": 0.573,
-  "avg_pnl": 0.1
+  "win_rate": 0.575,
+  "avg_pnl": 0.12
  },
  "by_symbol": {
   "BTC": {
@@ -20,20 +20,20 @@
    "avg_pnl": -0.21
   },
   "ETH": {
-   "n": 97,
-   "win": 58,
+   "n": 98,
+   "win": 59,
    "loss": 36,
    "expired": 3,
-   "win_rate": 0.617,
-   "avg_pnl": 0.14
+   "win_rate": 0.621,
+   "avg_pnl": 0.16
   },
   "SOL": {
-   "n": 99,
-   "win": 48,
+   "n": 100,
+   "win": 49,
    "loss": 43,
    "expired": 8,
-   "win_rate": 0.527,
-   "avg_pnl": 0.25
+   "win_rate": 0.533,
+   "avg_pnl": 0.3
   },
   "SUI": {
    "n": 86,
@@ -54,20 +54,20 @@
    "avg_pnl": -2.34
   },
   "1h": {
-   "n": 285,
-   "win": 165,
+   "n": 286,
+   "win": 166,
    "loss": 113,
    "expired": 7,
-   "win_rate": 0.594,
-   "avg_pnl": 0.29
+   "win_rate": 0.595,
+   "avg_pnl": 0.3
   },
   "4h": {
-   "n": 86,
-   "win": 37,
+   "n": 87,
+   "win": 38,
    "loss": 35,
    "expired": 14,
-   "win_rate": 0.514,
-   "avg_pnl": -0.12
+   "win_rate": 0.521,
+   "avg_pnl": -0.05
   }
  },
  "by_rating": {
@@ -80,12 +80,12 @@
    "avg_pnl": -1.04
   },
   "sell": {
-   "n": 114,
-   "win": 65,
+   "n": 115,
+   "win": 66,
    "loss": 46,
    "expired": 3,
-   "win_rate": 0.586,
-   "avg_pnl": 0.43
+   "win_rate": 0.589,
+   "avg_pnl": 0.44
   },
   "strong_buy": {
    "n": 9,
@@ -96,12 +96,12 @@
    "avg_pnl": 0.34
   },
   "strong_sell": {
-   "n": 157,
-   "win": 103,
+   "n": 158,
+   "win": 104,
    "loss": 52,
    "expired": 2,
-   "win_rate": 0.665,
-   "avg_pnl": 0.61
+   "win_rate": 0.667,
+   "avg_pnl": 0.64
   }
  },
  "by_kind": {
@@ -114,22 +114,22 @@
    "avg_pnl": -0.32
   },
   "trend": {
-   "n": 256,
-   "win": 143,
+   "n": 258,
+   "win": 145,
    "loss": 110,
    "expired": 3,
-   "win_rate": 0.565,
-   "avg_pnl": 0.31
+   "win_rate": 0.569,
+   "avg_pnl": 0.34
   }
  },
  "by_score": {
   "20-34": {
-   "n": 136,
-   "win": 67,
+   "n": 137,
+   "win": 68,
    "loss": 60,
    "expired": 9,
-   "win_rate": 0.528,
-   "avg_pnl": -0.2
+   "win_rate": 0.531,
+   "avg_pnl": -0.19
   },
   "35-49": {
    "n": 84,
@@ -140,12 +140,12 @@
    "avg_pnl": -0.4
   },
   "50-64": {
-   "n": 144,
-   "win": 91,
+   "n": 145,
+   "win": 92,
    "loss": 53,
    "expired": 0,
-   "win_rate": 0.632,
-   "avg_pnl": 0.44
+   "win_rate": 0.634,
+   "avg_pnl": 0.47
   },
   "65+": {
    "n": 22,
@@ -158,12 +158,12 @@
  },
  "by_params": {
   "7817b218": {
-   "n": 347,
-   "win": 187,
+   "n": 349,
+   "win": 189,
    "loss": 139,
    "expired": 21,
-   "win_rate": 0.574,
-   "avg_pnl": 0.05
+   "win_rate": 0.576,
+   "avg_pnl": 0.08
   },
   "cũ": {
    "n": 39,
@@ -177,12 +177,12 @@
  "indicators": {
   "ADX/DI": {
    "agree": {
-    "n": 221,
-    "win": 120,
+    "n": 222,
+    "win": 121,
     "loss": 96,
     "expired": 5,
-    "win_rate": 0.556,
-    "avg_pnl": 0.29
+    "win_rate": 0.558,
+    "avg_pnl": 0.32
    },
    "against": {
     "n": 130,
@@ -193,12 +193,12 @@
     "avg_pnl": -0.31
    },
    "neutral": {
-    "n": 35,
-    "win": 24,
+    "n": 36,
+    "win": 25,
     "loss": 11,
     "expired": 0,
-    "win_rate": 0.686,
-    "avg_pnl": 0.39
+    "win_rate": 0.694,
+    "avg_pnl": 0.43
    }
   },
   "Bollinger": {
@@ -219,22 +219,22 @@
     "avg_pnl": 1.06
    },
    "neutral": {
-    "n": 241,
-    "win": 131,
+    "n": 243,
+    "win": 133,
     "loss": 96,
     "expired": 14,
-    "win_rate": 0.577,
-    "avg_pnl": 0.09
+    "win_rate": 0.581,
+    "avg_pnl": 0.12
    }
   },
   "EMA 20/50/200": {
    "agree": {
-    "n": 267,
-    "win": 152,
+    "n": 269,
+    "win": 154,
     "loss": 111,
     "expired": 4,
-    "win_rate": 0.578,
-    "avg_pnl": 0.37
+    "win_rate": 0.581,
+    "avg_pnl": 0.4
    },
    "against": {
     "n": 119,
@@ -255,12 +255,12 @@
   },
   "Khung 1d": {
    "agree": {
-    "n": 214,
-    "win": 129,
+    "n": 216,
+    "win": 131,
     "loss": 80,
     "expired": 5,
-    "win_rate": 0.617,
-    "avg_pnl": 0.27
+    "win_rate": 0.621,
+    "avg_pnl": 0.31
    },
    "against": {
     "n": 69,
@@ -281,12 +281,12 @@
   },
   "Khối lượng": {
    "agree": {
-    "n": 83,
-    "win": 52,
+    "n": 84,
+    "win": 53,
     "loss": 24,
     "expired": 7,
-    "win_rate": 0.684,
-    "avg_pnl": 0.57
+    "win_rate": 0.688,
+    "avg_pnl": 0.58
    },
    "against": {
     "n": 14,
@@ -297,22 +297,22 @@
     "avg_pnl": -0.07
    },
    "neutral": {
-    "n": 289,
-    "win": 151,
+    "n": 290,
+    "win": 152,
     "loss": 124,
     "expired": 14,
-    "win_rate": 0.549,
-    "avg_pnl": -0.03
+    "win_rate": 0.551,
+    "avg_pnl": -0.01
    }
   },
   "MACD": {
    "agree": {
-    "n": 150,
-    "win": 84,
+    "n": 151,
+    "win": 85,
     "loss": 58,
     "expired": 8,
-    "win_rate": 0.592,
-    "avg_pnl": 0.66
+    "win_rate": 0.594,
+    "avg_pnl": 0.67
    },
    "against": {
     "n": 166,
@@ -323,22 +323,22 @@
     "avg_pnl": -0.67
    },
    "neutral": {
-    "n": 70,
-    "win": 47,
+    "n": 71,
+    "win": 48,
     "loss": 23,
     "expired": 0,
-    "win_rate": 0.671,
-    "avg_pnl": 0.72
+    "win_rate": 0.676,
+    "avg_pnl": 0.79
    }
   },
   "RSI": {
    "agree": {
-    "n": 247,
-    "win": 134,
+    "n": 249,
+    "win": 136,
     "loss": 108,
     "expired": 5,
-    "win_rate": 0.554,
-    "avg_pnl": 0.09
+    "win_rate": 0.557,
+    "avg_pnl": 0.12
    },
    "against": {
     "n": 138,
@@ -359,12 +359,12 @@
   },
   "Stoch RSI": {
    "agree": {
-    "n": 164,
-    "win": 88,
+    "n": 165,
+    "win": 89,
     "loss": 71,
     "expired": 5,
-    "win_rate": 0.553,
-    "avg_pnl": -0.1
+    "win_rate": 0.556,
+    "avg_pnl": -0.07
    },
    "against": {
     "n": 67,
@@ -375,12 +375,12 @@
     "avg_pnl": 0.77
    },
    "neutral": {
-    "n": 155,
-    "win": 85,
+    "n": 156,
+    "win": 86,
     "loss": 60,
     "expired": 10,
-    "win_rate": 0.586,
-    "avg_pnl": 0.02
+    "win_rate": 0.589,
+    "avg_pnl": 0.03
    }
   },
   "Xác nhận đảo chiều": {
