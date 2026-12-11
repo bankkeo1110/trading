@@ -1,5 +1,5 @@
 {
- "BTCUSDT|1h|squeeze": true,
+ "BTCUSDT|1h|squeeze": false,
  "BTCUSDT|4h|lower": {
   "candle": 1796472000000,
   "level": "near"
@@ -100,11 +100,11 @@
   "level": "near"
  },
  "BTCUSDT|1h|lower": {
-  "candle": 1796976000000,
-  "level": "near"
+  "candle": 1796997600000,
+  "level": "touch"
  },
  "SOLUSDT|1h|lower": {
-  "candle": 1796979600000,
+  "candle": 1796997600000,
   "level": "near"
  },
  "SUIUSDT|1h|lower": {
@@ -112,7 +112,7 @@
   "level": "near"
  },
  "ETHUSDT|1h|lower": {
-  "candle": 1796976000000,
+  "candle": 1796997600000,
   "level": "touch"
  },
  "SUIUSDT|4h|lower": {
