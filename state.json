@@ -1,5 +1,5 @@
 {
- "BTCUSDT|1h|squeeze": true,
+ "BTCUSDT|1h|squeeze": false,
  "BTCUSDT|4h|lower": {
   "candle": 1796990400000,
   "level": "near"
@@ -10,7 +10,7 @@
   "level": "near"
  },
  "BTCUSDT|1d|squeeze": false,
- "ETHUSDT|1h|squeeze": true,
+ "ETHUSDT|1h|squeeze": false,
  "ETHUSDT|4h|squeeze": true,
  "ETHUSDT|1d|lower": {
   "candle": 1796688000000,
@@ -24,7 +24,7 @@
   "level": "near"
  },
  "SOLUSDT|1d|squeeze": false,
- "SUIUSDT|1h|squeeze": true,
+ "SUIUSDT|1h|squeeze": false,
  "SUIUSDT|4h|squeeze": false,
  "SUIUSDT|1d|squeeze": false,
  "ETHUSDT|4h|lower": {
@@ -37,7 +37,7 @@
  },
  "advice|BTCUSDT|1h": {
   "rating": "neutral",
-  "candle": 1797130800000,
+  "candle": 1797134400000,
   "watch_candle": 1796835600000
  },
  "advice|BTCUSDT|4h": {
@@ -52,7 +52,7 @@
  },
  "advice|ETHUSDT|1h": {
   "rating": "neutral",
-  "candle": 1797130800000,
+  "candle": 1797134400000,
   "watch_candle": 1796828400000
  },
  "advice|ETHUSDT|4h": {
@@ -67,7 +67,7 @@
  },
  "advice|SOLUSDT|1h": {
   "rating": "sell",
-  "candle": 1797130800000,
+  "candle": 1797134400000,
   "watch_candle": 1797004800000
  },
  "advice|SOLUSDT|4h": {
@@ -82,7 +82,7 @@
  },
  "advice|SUIUSDT|1h": {
   "rating": "sell",
-  "candle": 1797130800000,
+  "candle": 1797134400000,
   "watch_candle": 1796943600000
  },
  "advice|SUIUSDT|4h": {
@@ -120,20 +120,20 @@
   "level": "touch"
  },
  "SOLUSDT|1h|upper": {
-  "candle": 1797051600000,
-  "level": "near"
+  "candle": 1797138000000,
+  "level": "touch"
  },
  "SUIUSDT|1h|upper": {
-  "candle": 1797091200000,
-  "level": "near"
+  "candle": 1797138000000,
+  "level": "touch"
  },
  "ETHUSDT|1h|upper": {
-  "candle": 1797134400000,
+  "candle": 1797138000000,
   "level": "touch"
  },
  "BTCUSDT|1h|upper": {
-  "candle": 1797130800000,
-  "level": "near"
+  "candle": 1797138000000,
+  "level": "touch"
  },
  "SOLUSDT|4h|upper": {
   "candle": 1796832000000,
@@ -144,11 +144,11 @@
   "level": "near"
  },
  "BTCUSDT|4h|upper": {
-  "candle": 1796860800000,
+  "candle": 1797134400000,
   "level": "near"
  },
  "ETHUSDT|4h|upper": {
-  "candle": 1796846400000,
-  "level": "near"
+  "candle": 1797134400000,
+  "level": "touch"
  }
 }
