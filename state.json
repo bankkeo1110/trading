@@ -36,63 +36,63 @@
   "level": "near"
  },
  "advice|BTCUSDT|1h": {
-  "rating": "neutral",
-  "candle": 1797199200000,
+  "rating": "sell",
+  "candle": 1797202800000,
   "watch_candle": 1796835600000
  },
  "advice|BTCUSDT|4h": {
   "rating": "sell",
-  "candle": 1797177600000,
+  "candle": 1797192000000,
   "watch_candle": 1796572800000
  },
  "advice|BTCUSDT|1d": {
-  "rating": "buy",
-  "candle": 1797033600000,
+  "rating": "watch_buy",
+  "candle": 1797120000000,
   "watch_candle": 1796860800000
  },
  "advice|ETHUSDT|1h": {
   "rating": "neutral",
-  "candle": 1797199200000,
+  "candle": 1797202800000,
   "watch_candle": 1797152400000
  },
  "advice|ETHUSDT|4h": {
   "rating": "sell",
-  "candle": 1797177600000,
+  "candle": 1797192000000,
   "watch_candle": 1796529600000
  },
  "advice|ETHUSDT|1d": {
   "rating": "watch_buy",
-  "candle": 1797033600000,
+  "candle": 1797120000000,
   "watch_candle": 1796601600000
  },
  "advice|SOLUSDT|1h": {
   "rating": "sell",
-  "candle": 1797199200000,
+  "candle": 1797202800000,
   "watch_candle": 1797004800000
  },
  "advice|SOLUSDT|4h": {
-  "rating": "sell",
-  "candle": 1797177600000,
+  "rating": "strong_sell",
+  "candle": 1797192000000,
   "watch_candle": 1796529600000
  },
  "advice|SOLUSDT|1d": {
-  "rating": "watch_buy",
-  "candle": 1797033600000,
+  "rating": "sell",
+  "candle": 1797120000000,
   "watch_candle": 1796860800000
  },
  "advice|SUIUSDT|1h": {
   "rating": "sell",
-  "candle": 1797199200000,
+  "candle": 1797202800000,
   "watch_candle": 1796943600000
  },
  "advice|SUIUSDT|4h": {
   "rating": "sell",
-  "candle": 1797177600000,
+  "candle": 1797192000000,
   "watch_candle": 1796414400000
  },
  "advice|SUIUSDT|1d": {
   "rating": "sell",
-  "candle": 1797033600000,
+  "candle": 1797120000000,
   "watch_candle": 1796342400000
  },
  "SOLUSDT|4h|lower": {
@@ -108,8 +108,8 @@
   "level": "near"
  },
  "SUIUSDT|1h|lower": {
-  "candle": 1797202800000,
-  "level": "touch"
+  "candle": 1797206400000,
+  "level": "near"
  },
  "ETHUSDT|1h|lower": {
   "candle": 1797199200000,
