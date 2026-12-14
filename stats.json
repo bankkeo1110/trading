@@ -1,13 +1,13 @@
 {
- "resolved": 421,
- "pending": 24,
+ "resolved": 422,
+ "pending": 23,
  "skipped": 0,
  "overall": {
-  "n": 421,
-  "win": 224,
+  "n": 422,
+  "win": 225,
   "loss": 172,
   "expired": 25,
-  "win_rate": 0.566,
+  "win_rate": 0.567,
   "avg_pnl": 0.12
  },
  "by_symbol": {
@@ -20,12 +20,12 @@
    "avg_pnl": -0.23
   },
   "ETH": {
-   "n": 103,
-   "win": 61,
+   "n": 104,
+   "win": 62,
    "loss": 38,
    "expired": 4,
-   "win_rate": 0.616,
-   "avg_pnl": 0.16
+   "win_rate": 0.62,
+   "avg_pnl": 0.17
   },
   "SOL": {
    "n": 109,
@@ -54,12 +54,12 @@
    "avg_pnl": -2.34
   },
   "1h": {
-   "n": 312,
-   "win": 177,
+   "n": 313,
+   "win": 178,
    "loss": 128,
    "expired": 7,
-   "win_rate": 0.58,
-   "avg_pnl": 0.24
+   "win_rate": 0.582,
+   "avg_pnl": 0.25
   },
   "4h": {
    "n": 94,
@@ -96,22 +96,22 @@
    "avg_pnl": 0.34
   },
   "strong_sell": {
-   "n": 177,
-   "win": 110,
+   "n": 178,
+   "win": 111,
    "loss": 61,
    "expired": 6,
-   "win_rate": 0.643,
-   "avg_pnl": 0.61
+   "win_rate": 0.645,
+   "avg_pnl": 0.62
   }
  },
  "by_kind": {
   "reversal": {
-   "n": 138,
-   "win": 69,
+   "n": 139,
+   "win": 70,
    "loss": 51,
    "expired": 18,
-   "win_rate": 0.575,
-   "avg_pnl": -0.34
+   "win_rate": 0.579,
+   "avg_pnl": -0.33
   },
   "trend": {
    "n": 283,
@@ -140,11 +140,11 @@
    "avg_pnl": -0.41
   },
   "50-64": {
-   "n": 160,
-   "win": 96,
+   "n": 161,
+   "win": 97,
    "loss": 60,
    "expired": 4,
-   "win_rate": 0.615,
+   "win_rate": 0.618,
    "avg_pnl": 0.47
   },
   "65+": {
@@ -158,11 +158,11 @@
  },
  "by_params": {
   "7817b218": {
-   "n": 382,
-   "win": 202,
+   "n": 383,
+   "win": 203,
    "loss": 155,
    "expired": 25,
-   "win_rate": 0.566,
+   "win_rate": 0.567,
    "avg_pnl": 0.08
   },
   "cũ": {
@@ -185,12 +185,12 @@
     "avg_pnl": 0.32
    },
    "against": {
-    "n": 136,
-    "win": 67,
+    "n": 137,
+    "win": 68,
     "loss": 53,
     "expired": 16,
-    "win_rate": 0.558,
-    "avg_pnl": -0.32
+    "win_rate": 0.562,
+    "avg_pnl": -0.31
    },
    "neutral": {
     "n": 42,
@@ -219,22 +219,22 @@
     "avg_pnl": 1.0
    },
    "neutral": {
-    "n": 266,
-    "win": 142,
+    "n": 267,
+    "win": 143,
     "loss": 106,
     "expired": 18,
-    "win_rate": 0.573,
-    "avg_pnl": 0.14
+    "win_rate": 0.574,
+    "avg_pnl": 0.15
    }
   },
   "EMA 20/50/200": {
    "agree": {
-    "n": 294,
-    "win": 164,
+    "n": 295,
+    "win": 165,
     "loss": 122,
     "expired": 8,
-    "win_rate": 0.573,
-    "avg_pnl": 0.39
+    "win_rate": 0.575,
+    "avg_pnl": 0.4
    },
    "against": {
     "n": 127,
@@ -255,11 +255,11 @@
   },
   "Khung 1d": {
    "agree": {
-    "n": 242,
-    "win": 142,
+    "n": 243,
+    "win": 143,
     "loss": 91,
     "expired": 9,
-    "win_rate": 0.609,
+    "win_rate": 0.611,
     "avg_pnl": 0.32
    },
    "against": {
@@ -297,11 +297,11 @@
     "avg_pnl": -0.07
    },
    "neutral": {
-    "n": 316,
-    "win": 162,
+    "n": 317,
+    "win": 163,
     "loss": 136,
     "expired": 18,
-    "win_rate": 0.544,
+    "win_rate": 0.545,
     "avg_pnl": 0.02
    }
   },
@@ -315,12 +315,12 @@
     "avg_pnl": 0.63
    },
    "against": {
-    "n": 176,
-    "win": 81,
+    "n": 177,
+    "win": 82,
     "loss": 81,
     "expired": 14,
-    "win_rate": 0.5,
-    "avg_pnl": -0.63
+    "win_rate": 0.503,
+    "avg_pnl": -0.62
    },
    "neutral": {
     "n": 81,
@@ -341,12 +341,12 @@
     "avg_pnl": 0.16
    },
    "against": {
-    "n": 147,
-    "win": 76,
+    "n": 148,
+    "win": 77,
     "loss": 55,
     "expired": 16,
-    "win_rate": 0.58,
-    "avg_pnl": 0.04
+    "win_rate": 0.583,
+    "avg_pnl": 0.05
    },
    "neutral": {
     "n": 1,
@@ -375,22 +375,22 @@
     "avg_pnl": 0.68
    },
    "neutral": {
-    "n": 172,
-    "win": 95,
+    "n": 173,
+    "win": 96,
     "loss": 67,
     "expired": 10,
-    "win_rate": 0.586,
-    "avg_pnl": 0.06
+    "win_rate": 0.589,
+    "avg_pnl": 0.07
    }
   },
   "Xác nhận đảo chiều": {
    "agree": {
-    "n": 128,
-    "win": 64,
+    "n": 129,
+    "win": 65,
     "loss": 46,
     "expired": 18,
-    "win_rate": 0.582,
-    "avg_pnl": -0.39
+    "win_rate": 0.586,
+    "avg_pnl": -0.38
    },
    "against": {
     "n": 0,
