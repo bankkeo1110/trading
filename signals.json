@@ -1,28 +1,6 @@
 [
  {
   "symbol": "ETHUSDT",
-  "tf": "4h",
-  "candle": 1796428800000,
-  "price": 1414.58,
-  "mid": 1593.935,
-  "upper": 1750.2491072968144,
-  "lower": 1437.6208927031855,
-  "pctb": -0.07370061826676583,
-  "rsi": 28.6194030787821,
-  "side": "lower",
-  "level": "touch",
-  "squeeze": false,
-  "ts": 1796429046,
-  "time": "2026-12-05 07:04",
-  "confluence": [
-   "1h",
-   "4h",
-   "1d"
-  ],
-  "type": "band"
- },
- {
-  "symbol": "ETHUSDT",
   "tf": "1d",
   "candle": 1796428800000,
   "price": 1413.38,
@@ -9472,6 +9450,24 @@
   "squeeze": false,
   "ts": 1797222901,
   "time": "2026-12-14 11:35",
+  "confluence": [],
+  "type": "band"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "candle": 1797224400000,
+  "price": 47318.76,
+  "mid": 47716.996499999994,
+  "upper": 48212.78903581613,
+  "lower": 47221.20396418386,
+  "pctb": 0.09838392953572404,
+  "rsi": 41.6129232872051,
+  "side": "lower",
+  "level": "near",
+  "squeeze": false,
+  "ts": 1797224447,
+  "time": "2026-12-14 12:00",
   "confluence": [],
   "type": "band"
  }
