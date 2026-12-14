@@ -4,7 +4,7 @@
   "candle": 1796990400000,
   "level": "near"
  },
- "BTCUSDT|4h|squeeze": true,
+ "BTCUSDT|4h|squeeze": false,
  "BTCUSDT|1d|lower": {
   "candle": 1796601600000,
   "level": "near"
@@ -108,7 +108,7 @@
   "level": "near"
  },
  "SUIUSDT|1h|lower": {
-  "candle": 1797238800000,
+  "candle": 1797246000000,
   "level": "near"
  },
  "ETHUSDT|1h|lower": {
