@@ -1,5 +1,41 @@
 [
  {
+  "time": "2026-12-14 11:21",
+  "ok": true,
+  "error": "",
+  "report": "Tổng quan: 422 lệnh đã chấm, thắng 225, thua 172, hết hạn 25. Tỉ lệ thắng 56,7% (trên mức hoà vốn 50%) nhưng lãi trung bình chỉ +0,12% mỗi lệnh, nên lợi thế còn mỏng.\n\nTheo coin: ETH tốt nhất (62%, n=104). BTC kém nhất (54,2%, lãi trung bình âm -0,23%). SOL và SUI ở mức trung bình (53,5% và 57,3%). Chênh lệch giữa các coin chưa đủ lớn để kết luận.\n\nTheo khung: 1h ổn (58,2%, n=313). 4h hơi yếu (52,6%, 18 lệnh hết hạn). 1d chỉ có 15 lệnh và lãi trung bình -2,34%, quá ít để kết luận, chỉ là dấu hiệu xấu.\n\nTheo loại lệnh: bán tốt hơn mua rõ rệt. \"Bán mạnh\" thắng 64,5% (n=178), \"bán\" thắng 59,7%. \"Mua\" chỉ thắng 39,2% (n=113, lãi trung bình -1,02%). \"Mua mạnh\" chỉ có 9 lệnh nên chưa kết luận được. Lệnh đảo chiều có lãi trung bình âm (-0,33%) dù thắng 57,9%. Lệnh thuận xu hướng lãi +0,34%.\n\nTheo điểm: 65+ thắng 79% (n=26) và 50-64 thắng 62%. Vùng 35-49 yếu nhất (45,5%) và vùng 20-34 chỉ 53% với lãi trung bình âm. Điểm càng cao càng đáng tin.\n\nChỉ báo: Khung 1d cùng chiều (61%) và khối lượng cùng chiều (67%, n=91) đang giúp. MACD cùng chiều cũng khá hơn (60% so với 50% khi ngược chiều). Bollinger cùng chiều đang hại (45%, lãi -0,86%, n=77), còn khi ngược chiều thì thắng 65%. Lý do có thể là Bollinger đang chấm điểm theo kiểu đảo chiều, không hợp với lệnh thuận xu hướng.\n\nLệnh thua gần đây: các lệnh MUA thua đều dựa vào +50 xác nhận đảo chiều, trong khi EMA, ADX, MACD và khung 1d đều ngược chiều. Đó là bắt đáy ngược xu hướng. Các lệnh BÁN MẠNH thua vào ngày 11-12/12 là bán sau khi đã giảm sâu, gặp nhịp hồi. Có một lệnh BTC 4h lỗ -4,19%, vượt xa mức cắt lỗ 1,5 ATR, nên có thể do giá nhảy khoảng trống.\n\nLời khuyên: ưu tiên lệnh điểm từ 50 trở lên và thuận xu hướng khung 1d. Hạn chế MUA đảo chiều khi EMA và 1d còn giảm. Không nên vào BÁN đuổi khi giá đã đi xa. Dữ liệu còn mỏng nên cần thêm mẫu.",
+  "changes": [
+   {
+    "param": "weak",
+    "old": 20,
+    "new": 26.0,
+    "reason": "Vùng điểm 20-34 có 148 lệnh, thắng 53,2% và lãi trung bình -0,17%, trong khi 50-64 thắng 61,8% và 65+ thắng 79,2%. Nâng ngưỡng nên mua/bán lên 26 (tối đa +30%) để bỏ bớt tín hiệu yếu."
+   },
+   {
+    "param": "w_confirm",
+    "old": 1,
+    "new": 0.75,
+    "reason": "Lệnh đảo chiều có lãi trung bình -0,33% với 18 lệnh hết hạn, và 'xác nhận đảo chiều' cùng chiều cũng có lãi -0,38% (n=129). Các lệnh MUA thua gần đây đều chỉ dựa vào +50 xác nhận trong khi xu hướng ngược. Lệnh 'mua' thắng chỉ 39,2% (n=113). Giảm trọng số để bớt bắt đáy ngược xu hướng."
+   },
+   {
+    "param": "w_bb",
+    "old": 1,
+    "new": 0.7,
+    "reason": "Bollinger cùng chiều thắng 45,2% với lãi trung bình -0,86% (n=77), còn ngược chiều thắng 65,3% với lãi +1,0% (n=78). Chỉ báo này đang gây nhiễu nên giảm trọng số."
+   },
+   {
+    "param": "w_daily",
+    "old": 1,
+    "new": 1.3,
+    "reason": "Khung 1d cùng chiều thắng 61,1% (n=243), ngược chiều 51,4% (n=76), trung lập 52,9%. Tăng trọng số để ưu tiên lệnh thuận xu hướng lớn."
+   }
+  ],
+  "rejected": [],
+  "resolved": 422,
+  "params_id": "7817b218",
+  "summary": "Đã chấm 422 tín hiệu: 225 đúng, 172 sai, 25 hết hạn (tỉ lệ đúng 57%, lãi/lỗ TB 0.12%).\nTheo khung: 1d 47% (15), 1h 58% (313), 4h 53% (94)\nTheo coin: BTC 54% (111), ETH 62% (104), SOL 54% (109), SUI 57% (98)\nCanh mua/bán: 61/109 đi đúng hướng sau 12 nến.\nĐang chờ kết quả: 24."
+ },
+ {
   "time": "2026-12-07 04:14",
   "ok": true,
   "error": "",
