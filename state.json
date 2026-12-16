@@ -37,7 +37,7 @@
  },
  "advice|BTCUSDT|1h": {
   "rating": "watch_buy",
-  "candle": 1797433200000,
+  "candle": 1797436800000,
   "watch_candle": 1797433200000
  },
  "advice|BTCUSDT|4h": {
@@ -100,8 +100,8 @@
   "level": "touch"
  },
  "BTCUSDT|1h|lower": {
-  "candle": 1797436800000,
-  "level": "touch"
+  "candle": 1797440400000,
+  "level": "near"
  },
  "SOLUSDT|1h|lower": {
   "candle": 1797440400000,
