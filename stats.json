@@ -411,10 +411,10 @@
   }
  },
  "watch": {
-  "n": 130,
+  "n": 131,
   "right": 75,
-  "wrong": 55,
-  "right_rate": 0.577
+  "wrong": 56,
+  "right_rate": 0.573
  },
  "recent_losses": [
   {
