@@ -46494,7 +46494,10 @@
   "time": "2026-12-18 07:00",
   "sl": 0.5866838569989168,
   "tp1": 0.5470484290032497,
-  "tp2": 0.5350968580064994
+  "tp2": 0.5350968580064994,
+  "outcome": "loss",
+  "bars": 19,
+  "pnl_pct": -4.95
  },
  {
   "symbol": "SUIUSDT",
@@ -46918,7 +46921,10 @@
   "time": "2026-12-18 10:02",
   "sl": 0.5867835400237497,
   "tp1": 0.5494493799287509,
-  "tp2": 0.5371987598575018
+  "tp2": 0.5371987598575018,
+  "outcome": "loss",
+  "bars": 16,
+  "pnl_pct": -4.47
  },
  {
   "symbol": "SUIUSDT",
@@ -47519,5 +47525,75 @@
   "sl": 56.29572231424628,
   "tp1": 58.44427768575372,
   "tp2": 59.51855537150744
+ },
+ {
+  "symbol": "SUIUSDT",
+  "tf": "1h",
+  "candle": 1797616800000,
+  "price": 0.5889,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 3.3,
+    "note": "ADX 25: xu hướng tăng vừa — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 3.3,
+    "note": "xu hướng lẫn lộn (giá trên EMA200, EMA20 trên EMA50) — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "MACD",
+    "points": 6.7,
+    "note": "MACD trên đường tín hiệu, động lượng tăng dần — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "RSI",
+    "points": -15,
+    "note": "RSI 71: quá mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": -3,
+    "note": "K 100: vùng quá mua"
+   },
+   {
+    "name": "Bollinger",
+    "points": -10,
+    "note": "giá ở BB trên"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (1.0 lần TB20)"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": -25,
+    "note": "phân kỳ giảm (giá tạo đỉnh cao hơn nhưng RSI thấp hơn)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": -1,
+  "in_zone": true,
+  "ema_trend": 0,
+  "atr": 0.007530680480608118,
+  "rsi": 71.25729906259998,
+  "adx": 25.133737591476976,
+  "swing_low": 0.556,
+  "swing_high": 0.5889,
+  "score": -48,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1797620419,
+  "time": "2026-12-19 02:00",
+  "sl": 0.592665340240304,
+  "tp1": 0.5776039792790878,
+  "tp2": 0.5663079585581756
  }
 ]
