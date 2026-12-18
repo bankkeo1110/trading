@@ -81,8 +81,8 @@
   "watch_candle": 1796860800000
  },
  "advice|SUIUSDT|1h": {
-  "rating": "neutral",
-  "candle": 1797606000000,
+  "rating": "buy",
+  "candle": 1797609600000,
   "watch_candle": 1797552000000
  },
  "advice|SUIUSDT|4h": {
@@ -124,7 +124,7 @@
   "level": "near"
  },
  "SUIUSDT|1h|upper": {
-  "candle": 1797609600000,
+  "candle": 1797613200000,
   "level": "touch"
  },
  "ETHUSDT|1h|upper": {
