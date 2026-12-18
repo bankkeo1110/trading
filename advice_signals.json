@@ -46004,7 +46004,10 @@
   "time": "2026-12-18 04:03",
   "sl": 58.09,
   "tp1": 58.09,
-  "tp2": 58.09
+  "tp2": 58.09,
+  "outcome": "right",
+  "bars": 12,
+  "pnl_pct": 4.65
  },
  {
   "symbol": "SUIUSDT",
@@ -46904,5 +46907,70 @@
   "sl": 0.5867835400237497,
   "tp1": 0.5494493799287509,
   "tp2": 0.5371987598575018
+ },
+ {
+  "symbol": "SUIUSDT",
+  "tf": "1h",
+  "candle": 1797580800000,
+  "price": 0.5604,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -10,
+    "note": "ADX 27: xu hướng giảm vừa"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 trên EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": -10,
+    "note": "MACD dưới đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -0.2,
+    "note": "RSI 49: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 3,
+    "note": "K 6: vùng quá bán"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.20)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.3 lần TB20)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 0.006911444910591956,
+  "rsi": 49.308159310683145,
+  "adx": 27.115804876473703,
+  "swing_low": 0.5566,
+  "swing_high": 0.5725,
+  "score": -35,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1797584691,
+  "time": "2026-12-18 16:04",
+  "sl": 0.570767167365888,
+  "tp1": 0.5500328326341121,
+  "tp2": 0.5396656652682241
  }
 ]
