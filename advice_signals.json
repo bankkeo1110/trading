@@ -47841,7 +47841,10 @@
   "time": "2026-12-19 05:01",
   "sl": 1528.19,
   "tp1": 1528.19,
-  "tp2": 1528.19
+  "tp2": 1528.19,
+  "outcome": "wrong",
+  "bars": 12,
+  "pnl_pct": -2.61
  },
  {
   "symbol": "SUIUSDT",
@@ -47911,7 +47914,10 @@
   "time": "2026-12-19 05:01",
   "sl": 0.5929,
   "tp1": 0.5929,
-  "tp2": 0.5929
+  "tp2": 0.5929,
+  "outcome": "wrong",
+  "bars": 12,
+  "pnl_pct": -4.4
  },
  {
   "symbol": "ETHUSDT",
@@ -48902,5 +48908,75 @@
   "sl": 1600.7575663870402,
   "tp1": 1535.9273008388795,
   "tp2": 1503.5646016777591
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "candle": 1797670800000,
+  "price": 47073.59,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 5.0,
+    "note": "ADX 34: xu hướng tăng mạnh — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 3.3,
+    "note": "xu hướng lẫn lộn (giá trên EMA200, EMA20 trên EMA50) — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "MACD",
+    "points": 3.3,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "RSI",
+    "points": 4.1,
+    "note": "RSI 66: nghiêng mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 75: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.78)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.5 lần TB20)"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": -25,
+    "note": "phân kỳ giảm (giá tạo đỉnh cao hơn nhưng RSI thấp hơn)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": -1,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 481.4520953131385,
+  "rsi": 66.31018427759395,
+  "adx": 34.46698986061742,
+  "swing_low": 45712.16,
+  "swing_high": 47478.0,
+  "score": -17,
+  "rating": "watch_sell",
+  "type": "advice",
+  "ts": 1797674687,
+  "time": "2026-12-19 17:04",
+  "sl": 47073.59,
+  "tp1": 47073.59,
+  "tp2": 47073.59
  }
 ]
