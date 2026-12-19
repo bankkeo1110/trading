@@ -48204,7 +48204,10 @@
   "time": "2026-12-19 09:00",
   "sl": 47022.05,
   "tp1": 47022.05,
-  "tp2": 47022.05
+  "tp2": 47022.05,
+  "outcome": "wrong",
+  "bars": 12,
+  "pnl_pct": -0.59
  },
  {
   "symbol": "SOLUSDT",
@@ -48274,7 +48277,10 @@
   "time": "2026-12-19 09:00",
   "sl": 59.52,
   "tp1": 59.52,
-  "tp2": 59.52
+  "tp2": 59.52,
+  "outcome": "wrong",
+  "bars": 12,
+  "pnl_pct": -1.29
  },
  {
   "symbol": "BTCUSDT",
@@ -49261,5 +49267,70 @@
   "sl": 0.6283391513736583,
   "tp1": 0.6056825458790254,
   "tp2": 0.5953650917580507
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "candle": 1797685200000,
+  "price": 47299.1,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 15,
+    "note": "ADX 37: xu hướng tăng mạnh"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 10,
+    "note": "xu hướng lẫn lộn (giá trên EMA200, EMA20 trên EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": 10,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": 4.7,
+    "note": "RSI 69: nghiêng mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 74: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.77)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.5 lần TB20)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 418.310385363886,
+  "rsi": 68.74917265558034,
+  "adx": 36.83419439618143,
+  "swing_low": 46803.94,
+  "swing_high": 47478.0,
+  "score": 32,
+  "rating": "buy",
+  "type": "advice",
+  "ts": 1797689048,
+  "time": "2026-12-19 21:04",
+  "sl": 46671.63442195417,
+  "tp1": 47926.565578045826,
+  "tp2": 48554.03115609166
  }
 ]
