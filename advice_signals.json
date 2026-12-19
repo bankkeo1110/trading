@@ -44806,7 +44806,10 @@
   "time": "2026-12-17 19:04",
   "sl": 41964.590420463996,
   "tp1": 47390.35873860801,
-  "tp2": 49017.58747721603
+  "tp2": 49017.58747721603,
+  "outcome": "win",
+  "bars": 12,
+  "pnl_pct": 3.56
  },
  {
   "symbol": "ETHUSDT",
@@ -49118,5 +49121,75 @@
   "sl": 0.628517891533866,
   "tp1": 0.6066463253984022,
   "tp2": 0.5957926507968043
+ },
+ {
+  "symbol": "SUIUSDT",
+  "tf": "1h",
+  "candle": 1797678000000,
+  "price": 0.6175,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 7.5,
+    "note": "ADX 48: xu hướng tăng mạnh — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 15.0,
+    "note": "xu hướng tăng rõ (giá > EMA200, EMA20 > EMA50 > EMA200) — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "MACD",
+    "points": 5.0,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "RSI",
+    "points": -15,
+    "note": "RSI 72: quá mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 58: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.78)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.6 lần TB20)"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": 0,
+    "note": "chưa có — chờ nến giảm đóng dưới đáy nến trước, hoặc RSI quay xuống"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": -1,
+  "in_zone": true,
+  "ema_trend": 1,
+  "atr": 0.006968941420132021,
+  "rsi": 72.49486055440991,
+  "adx": 47.92311742690543,
+  "swing_low": 0.604,
+  "swing_high": 0.6249,
+  "score": 4,
+  "rating": "watch_sell",
+  "type": "advice",
+  "ts": 1797681854,
+  "time": "2026-12-19 19:04",
+  "sl": 0.6175,
+  "tp1": 0.6175,
+  "tp2": 0.6175
  }
 ]
