@@ -56,8 +56,8 @@
   "watch_candle": 1797692400000
  },
  "advice|ETHUSDT|4h": {
-  "rating": "sell",
-  "candle": 1797724800000,
+  "rating": "neutral",
+  "candle": 1797739200000,
   "watch_candle": 1797681600000
  },
  "advice|ETHUSDT|1d": {
@@ -67,12 +67,12 @@
  },
  "advice|SOLUSDT|1h": {
   "rating": "buy",
-  "candle": 1797746400000,
+  "candle": 1797750000000,
   "watch_candle": 1797663600000
  },
  "advice|SOLUSDT|4h": {
   "rating": "neutral",
-  "candle": 1797724800000,
+  "candle": 1797739200000,
   "watch_candle": 1796529600000
  },
  "advice|SOLUSDT|1d": {
@@ -82,12 +82,12 @@
  },
  "advice|SUIUSDT|1h": {
   "rating": "neutral",
-  "candle": 1797746400000,
+  "candle": 1797750000000,
   "watch_candle": 1797678000000
  },
  "advice|SUIUSDT|4h": {
-  "rating": "strong_sell",
-  "candle": 1797724800000,
+  "rating": "sell",
+  "candle": 1797739200000,
   "watch_candle": 1797696000000
  },
  "advice|SUIUSDT|1d": {
