@@ -36,13 +36,13 @@
   "level": "near"
  },
  "advice|BTCUSDT|1h": {
-  "rating": "buy",
-  "candle": 1797746400000,
+  "rating": "neutral",
+  "candle": 1797750000000,
   "watch_candle": 1797670800000
  },
  "advice|BTCUSDT|4h": {
   "rating": "sell",
-  "candle": 1797724800000,
+  "candle": 1797739200000,
   "watch_candle": 1797480000000
  },
  "advice|BTCUSDT|1d": {
@@ -52,7 +52,7 @@
  },
  "advice|ETHUSDT|1h": {
   "rating": "buy",
-  "candle": 1797746400000,
+  "candle": 1797750000000,
   "watch_candle": 1797692400000
  },
  "advice|ETHUSDT|4h": {
