@@ -1,5 +1,41 @@
 [
  {
+  "time": "2026-12-21 00:42",
+  "ok": true,
+  "error": "",
+  "report": "Tổng quan: 557 lệnh đã chốt, win_rate 57% (299 đúng, 226 sai, 32 hết hạn), pnl trung bình +0,15%. Cao hơn mức hoà vốn 50% nhưng lãi mỏng. Mẫu vừa đủ để thấy xu hướng, chưa chắc chắn.\n\nTheo nhóm: SOL tốt nhất (58,6%, pnl +0,54%). BTC và ETH win_rate ổn nhưng pnl hơi âm. SUI yếu nhất (54%). Khung 1h chiếm đa số (417 lệnh, 57,6%). Khung 4h 55,9%. Khung 1d chỉ 17 lệnh, 47% và pnl -2,04%, mẫu quá ít nên chỉ là dấu hiệu. Về loại lệnh: strong_sell (63,8%, 233 lệnh) và strong_buy (66,7%, chỉ 12 lệnh) tốt. Lệnh \"buy\" thường kém nhất (44,9%, pnl -0,7%, 154 lệnh). Lệnh đảo chiều (reversal) có pnl âm (-0,23%) dù win_rate 57%. Lệnh thuận xu hướng pnl +0,36%. Theo điểm: dưới 50 gần như hoà vốn hoặc lỗ (20-34: 52%, 35-49: 49,5%), từ 50 trở lên rõ rệt tốt hơn (50-64: 63%, 65+: 68%). Lệnh CANH MUA/BÁN đúng 58%.\n\nChỉ báo: MACD cùng chiều giúp (59,8%, +0,6%), ngược chiều hại (49,8%, -0,5%). Khối lượng cùng chiều khá tốt (62,6%, n=123). Bollinger đang hại: cùng chiều chỉ 42% (pnl -0,8%), ngược chiều lại 64,7%, tức là bot đang đuổi giá ở biên dải. Stoch RSI cùng chiều hơi kém (53,6%) so với ngược chiều (59,8%).\n\nLệnh thua gần đây: phần lớn là lệnh sell/buy điểm thấp (25-39) ở khung 1h. Nhiều lệnh bán dựa vào xác nhận đảo chiều -25 và Bollinger/Stoch bán trong khi EMA, MACD, ADX còn nghiêng mua. Tín hiệu mâu thuẫn nên dễ bị quét cắt lỗ. Các lệnh buy thua có EMA/ADX dương nhưng MACD âm và khung 1d ngược chiều (-8).\n\nLời khuyên: ưu tiên lệnh từ 50 điểm trở lên. Lệnh 20-49 chỉ nên coi là tham khảo, nhất là lệnh buy và lệnh ngược khung 1d. Tránh lệnh có nhiều chỉ báo chính mâu thuẫn nhau. Luôn đặt cắt lỗ.",
+  "changes": [
+   {
+    "param": "weak",
+    "old": 20,
+    "new": 26.0,
+    "reason": "Nhóm điểm 20-34 (n=197) chỉ thắng 52,2%, pnl -0,18%; 35-49 thắng 49,5%; từ 50 trở lên 63-68%. Nâng ngưỡng lên mức tối đa cho phép (+30%) để lọc bớt lệnh yếu."
+   },
+   {
+    "param": "w_bb",
+    "old": 1,
+    "new": 0.7,
+    "reason": "Bollinger cùng chiều lệnh chỉ thắng 42,2% (n=108, pnl -0,8%) còn ngược chiều thắng 64,7% (n=107); chỉ báo đang gây hại nên giảm trọng số."
+   },
+   {
+    "param": "w_macd",
+    "old": 1,
+    "new": 1.3,
+    "reason": "MACD cùng chiều thắng 59,8% (pnl +0,6%), ngược chiều 49,8% (pnl -0,5%) với n lớn (217 và 235), phân biệt tốt nên tăng trọng số."
+   },
+   {
+    "param": "w_stoch",
+    "old": 1,
+    "new": 0.7,
+    "reason": "Stoch RSI cùng chiều thắng 53,6% (pnl -0,07%) thấp hơn ngược chiều 59,8% (n=103); hơi gây hại nên giảm nhẹ trọng số."
+   }
+  ],
+  "rejected": [],
+  "resolved": 557,
+  "params_id": "7817b218",
+  "summary": "Đã chấm 557 tín hiệu: 299 đúng, 226 sai, 32 hết hạn (tỉ lệ đúng 57%, lãi/lỗ TB 0.15%).\nTheo khung: 1d 47% (17), 1h 58% (417), 4h 56% (123)\nTheo coin: BTC 56% (148), ETH 59% (133), SOL 59% (142), SUI 54% (134)\nCanh mua/bán: 86/148 đi đúng hướng sau 12 nến.\nĐang chờ kết quả: 27."
+ },
+ {
   "time": "2026-12-14 11:21",
   "ok": true,
   "error": "",
