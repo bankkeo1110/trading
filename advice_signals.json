@@ -48645,7 +48645,10 @@
   "time": "2026-12-19 14:04",
   "sl": 60.77643032447345,
   "tp1": 58.99070902657964,
-  "tp2": 57.861418053159284
+  "tp2": 57.861418053159284,
+  "outcome": "win",
+  "bars": 21,
+  "pnl_pct": 1.88
  },
  {
   "symbol": "ETHUSDT",
@@ -48858,7 +48861,10 @@
   "time": "2026-12-19 16:02",
   "sl": 47731.61151286414,
   "tp1": 46263.62546140757,
-  "tp2": 45502.79092281515
+  "tp2": 45502.79092281515,
+  "outcome": "win",
+  "bars": 19,
+  "pnl_pct": 1.62
  },
  {
   "symbol": "ETHUSDT",
@@ -49074,7 +49080,10 @@
   "time": "2026-12-19 18:01",
   "sl": 60.998632639976535,
   "tp1": 59.004102080070396,
-  "tp2": 57.988204160140796
+  "tp2": 57.988204160140796,
+  "outcome": "win",
+  "bars": 17,
+  "pnl_pct": 1.69
  },
  {
   "symbol": "SUIUSDT",
@@ -49504,7 +49513,10 @@
   "time": "2026-12-19 23:04",
   "sl": 1563.56,
   "tp1": 1563.56,
-  "tp2": 1563.56
+  "tp2": 1563.56,
+  "outcome": "right",
+  "bars": 12,
+  "pnl_pct": 1.0
  },
  {
   "symbol": "ETHUSDT",
@@ -50394,5 +50406,145 @@
   "sl": 0.6322052662198733,
   "tp1": 0.5884842013403802,
   "tp2": 0.5665684026807603
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tf": "4h",
+  "candle": 1797724800000,
+  "price": 1547.91,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 3.3,
+    "note": "ADX 29: xu hướng tăng vừa — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 trên EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": 3.3,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "RSI",
+    "points": 2.9,
+    "note": "RSI 62: nghiêng mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 63: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.74)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.5 lần TB20)"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": -25,
+    "note": "RSI quay xuống dưới 70"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": -1,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 37.50655647805549,
+  "rsi": 61.718884347584876,
+  "adx": 28.995034259809984,
+  "swing_low": 1419.53,
+  "swing_high": 1589.97,
+  "score": -34,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1797739493,
+  "time": "2026-12-20 11:04",
+  "sl": 1608.7232782390279,
+  "tp1": 1491.6501652829168,
+  "tp2": 1435.3903305658337
+ },
+ {
+  "symbol": "SUIUSDT",
+  "tf": "4h",
+  "candle": 1797724800000,
+  "price": 0.5969,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 5.0,
+    "note": "ADX 34: xu hướng tăng mạnh — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 trên EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": 3.3,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "RSI",
+    "points": 2.0,
+    "note": "RSI 58: nghiêng mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 49: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.68)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.7 lần TB20)"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": -50,
+    "note": "nến giảm đóng dưới đáy nến trước; RSI quay xuống dưới 70"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": -1,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 0.01498120869427898,
+  "rsi": 57.91330596079586,
+  "adx": 34.148117867496886,
+  "swing_low": 0.556,
+  "swing_high": 0.6249,
+  "score": -58,
+  "rating": "strong_sell",
+  "type": "advice",
+  "ts": 1797739493,
+  "time": "2026-12-20 11:04",
+  "sl": 0.6323906043471395,
+  "tp1": 0.5744281869585816,
+  "tp2": 0.551956373917163
  }
 ]
