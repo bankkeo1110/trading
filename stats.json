@@ -1,23 +1,23 @@
 {
- "resolved": 563,
- "pending": 31,
+ "resolved": 564,
+ "pending": 30,
  "skipped": 0,
  "overall": {
-  "n": 563,
-  "win": 303,
+  "n": 564,
+  "win": 304,
   "loss": 228,
   "expired": 32,
   "win_rate": 0.571,
-  "avg_pnl": 0.16
+  "avg_pnl": 0.17
  },
  "by_symbol": {
   "BTC": {
-   "n": 149,
-   "win": 78,
+   "n": 150,
+   "win": 79,
    "loss": 63,
    "expired": 8,
-   "win_rate": 0.553,
-   "avg_pnl": -0.12
+   "win_rate": 0.556,
+   "avg_pnl": -0.11
   },
   "ETH": {
    "n": 135,
@@ -54,11 +54,11 @@
    "avg_pnl": -2.04
   },
   "1h": {
-   "n": 421,
-   "win": 236,
+   "n": 422,
+   "win": 237,
    "loss": 174,
    "expired": 11,
-   "win_rate": 0.576,
+   "win_rate": 0.577,
    "avg_pnl": 0.19
   },
   "4h": {
@@ -96,11 +96,11 @@
    "avg_pnl": 0.86
   },
   "strong_sell": {
-   "n": 235,
-   "win": 145,
+   "n": 236,
+   "win": 146,
    "loss": 81,
    "expired": 9,
-   "win_rate": 0.642,
+   "win_rate": 0.643,
    "avg_pnl": 0.56
   }
  },
@@ -114,11 +114,11 @@
    "avg_pnl": -0.18
   },
   "trend": {
-   "n": 362,
-   "win": 199,
+   "n": 363,
+   "win": 200,
    "loss": 153,
    "expired": 10,
-   "win_rate": 0.565,
+   "win_rate": 0.567,
    "avg_pnl": 0.36
   }
  },
@@ -140,12 +140,12 @@
    "avg_pnl": -0.16
   },
   "50-64": {
-   "n": 205,
-   "win": 127,
+   "n": 206,
+   "win": 128,
    "loss": 73,
    "expired": 5,
-   "win_rate": 0.635,
-   "avg_pnl": 0.54
+   "win_rate": 0.637,
+   "avg_pnl": 0.55
   },
   "65+": {
    "n": 42,
@@ -158,11 +158,11 @@
  },
  "by_params": {
   "7817b218": {
-   "n": 524,
-   "win": 281,
+   "n": 525,
+   "win": 282,
    "loss": 211,
    "expired": 32,
-   "win_rate": 0.571,
+   "win_rate": 0.572,
    "avg_pnl": 0.14
   },
   "cũ": {
@@ -177,11 +177,11 @@
  "indicators": {
   "ADX/DI": {
    "agree": {
-    "n": 318,
-    "win": 168,
+    "n": 319,
+    "win": 169,
     "loss": 138,
     "expired": 12,
-    "win_rate": 0.549,
+    "win_rate": 0.55,
     "avg_pnl": 0.31
    },
    "against": {
@@ -219,21 +219,21 @@
     "avg_pnl": 0.9
    },
    "neutral": {
-    "n": 347,
-    "win": 193,
+    "n": 348,
+    "win": 194,
     "loss": 133,
     "expired": 21,
-    "win_rate": 0.592,
+    "win_rate": 0.593,
     "avg_pnl": 0.23
    }
   },
   "EMA 20/50/200": {
    "agree": {
-    "n": 380,
-    "win": 211,
+    "n": 381,
+    "win": 212,
     "loss": 158,
     "expired": 11,
-    "win_rate": 0.572,
+    "win_rate": 0.573,
     "avg_pnl": 0.37
    },
    "against": {
@@ -255,12 +255,12 @@
   },
   "Khung 1d": {
    "agree": {
-    "n": 337,
-    "win": 195,
+    "n": 338,
+    "win": 196,
     "loss": 128,
     "expired": 14,
-    "win_rate": 0.604,
-    "avg_pnl": 0.34
+    "win_rate": 0.605,
+    "avg_pnl": 0.35
    },
    "against": {
     "n": 121,
@@ -297,22 +297,22 @@
     "avg_pnl": -0.02
    },
    "neutral": {
-    "n": 421,
-    "win": 222,
+    "n": 422,
+    "win": 223,
     "loss": 175,
     "expired": 24,
-    "win_rate": 0.559,
+    "win_rate": 0.56,
     "avg_pnl": 0.12
    }
   },
   "MACD": {
    "agree": {
-    "n": 219,
-    "win": 123,
+    "n": 220,
+    "win": 124,
     "loss": 83,
     "expired": 13,
-    "win_rate": 0.597,
-    "avg_pnl": 0.59
+    "win_rate": 0.599,
+    "avg_pnl": 0.6
    },
    "against": {
     "n": 239,
@@ -333,11 +333,11 @@
   },
   "RSI": {
    "agree": {
-    "n": 365,
-    "win": 197,
+    "n": 366,
+    "win": 198,
     "loss": 155,
     "expired": 13,
-    "win_rate": 0.56,
+    "win_rate": 0.561,
     "avg_pnl": 0.2
    },
    "against": {
@@ -375,11 +375,11 @@
     "avg_pnl": 0.57
    },
    "neutral": {
-    "n": 224,
-    "win": 126,
+    "n": 225,
+    "win": 127,
     "loss": 88,
     "expired": 10,
-    "win_rate": 0.589,
+    "win_rate": 0.591,
     "avg_pnl": 0.18
    }
   },
