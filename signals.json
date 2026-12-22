@@ -1,111 +1,6 @@
 [
  {
   "symbol": "SUIUSDT",
-  "tf": "4h",
-  "candle": 1797292800000,
-  "price": 0.5533,
-  "mid": 0.57781,
-  "upper": 0.5967130050521074,
-  "lower": 0.5589069949478926,
-  "pctb": -0.1483096188261224,
-  "rsi": 31.759887086153242,
-  "side": "lower",
-  "level": "touch",
-  "squeeze": false,
-  "ts": 1797292844,
-  "time": "2026-12-15 07:00",
-  "confluence": [
-   "1h",
-   "4h"
-  ],
-  "type": "band"
- },
- {
-  "symbol": "SUIUSDT",
-  "tf": "1h",
-  "candle": 1797292800000,
-  "price": 0.5495,
-  "mid": 0.570735,
-  "upper": 0.591685921220796,
-  "lower": 0.549784078779204,
-  "pctb": -0.006779625015295791,
-  "rsi": 24.933247233025355,
-  "side": "lower",
-  "level": "touch",
-  "squeeze": false,
-  "ts": 1797295666,
-  "time": "2026-12-15 07:47",
-  "confluence": [
-   "1h",
-   "4h"
-  ],
-  "type": "band"
- },
- {
-  "symbol": "BTCUSDT",
-  "tf": "1h",
-  "candle": 1797296400000,
-  "price": 45598.34,
-  "mid": 46605.504,
-  "upper": 47730.53365846061,
-  "lower": 45480.47434153939,
-  "pctb": 0.05238335610719971,
-  "rsi": 31.210146372342578,
-  "side": "lower",
-  "level": "near",
-  "squeeze": false,
-  "ts": 1797296606,
-  "time": "2026-12-15 08:03",
-  "confluence": [
-   "1h",
-   "4h"
-  ],
-  "type": "band"
- },
- {
-  "symbol": "ETHUSDT",
-  "tf": "1h",
-  "candle": 1797296400000,
-  "price": 1389.2,
-  "mid": 1440.3754999999999,
-  "upper": 1502.892396747999,
-  "lower": 1377.8586032520006,
-  "pctb": 0.09070665162504539,
-  "rsi": 28.391482832536255,
-  "side": "lower",
-  "level": "near",
-  "squeeze": false,
-  "ts": 1797296606,
-  "time": "2026-12-15 08:03",
-  "confluence": [
-   "1h",
-   "4h"
-  ],
-  "type": "band"
- },
- {
-  "symbol": "SOLUSDT",
-  "tf": "1h",
-  "candle": 1797296400000,
-  "price": 55.72,
-  "mid": 56.939,
-  "upper": 58.42269673451147,
-  "lower": 55.45530326548853,
-  "pctb": 0.08920176487367655,
-  "rsi": 34.967270608688565,
-  "side": "lower",
-  "level": "near",
-  "squeeze": false,
-  "ts": 1797296606,
-  "time": "2026-12-15 08:03",
-  "confluence": [
-   "1h",
-   "4h"
-  ],
-  "type": "band"
- },
- {
-  "symbol": "SUIUSDT",
   "tf": "1h",
   "candle": 1797296400000,
   "price": 0.5488,
@@ -9684,6 +9579,105 @@
    "1h",
    "4h"
   ],
+  "type": "band"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "candle": 1797976800000,
+  "price": 48328.84,
+  "mid": 45697.572,
+  "upper": 47592.18139470488,
+  "lower": 43802.96260529512,
+  "pctb": 1.1944090975569837,
+  "rsi": 77.10534271534061,
+  "side": "upper",
+  "level": "touch",
+  "squeeze": false,
+  "ts": 1797977106,
+  "time": "2026-12-23 05:05",
+  "confluence": [
+   "1h",
+   "4h"
+  ],
+  "type": "band"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "candle": 1797976800000,
+  "price": 1565.49,
+  "mid": 1483.635,
+  "upper": 1543.4578680355598,
+  "lower": 1423.8121319644401,
+  "pctb": 1.1841447316713722,
+  "rsi": 73.438239239935,
+  "side": "upper",
+  "level": "touch",
+  "squeeze": false,
+  "ts": 1797977106,
+  "time": "2026-12-23 05:05",
+  "confluence": [],
+  "type": "band"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tf": "1h",
+  "candle": 1797976800000,
+  "price": 61.51,
+  "mid": 57.946000000000005,
+  "upper": 60.55894776067185,
+  "lower": 55.33305223932816,
+  "pctb": 1.181988376048439,
+  "rsi": 75.77002313319693,
+  "side": "upper",
+  "level": "touch",
+  "squeeze": false,
+  "ts": 1797977106,
+  "time": "2026-12-23 05:05",
+  "confluence": [
+   "1h",
+   "4h"
+  ],
+  "type": "band"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tf": "4h",
+  "candle": 1797969600000,
+  "price": 61.5,
+  "mid": 58.891,
+  "upper": 61.34254563490056,
+  "lower": 56.43945436509944,
+  "pctb": 1.032113284545451,
+  "rsi": 66.1398615094489,
+  "side": "upper",
+  "level": "touch",
+  "squeeze": false,
+  "ts": 1797977106,
+  "time": "2026-12-23 05:05",
+  "confluence": [
+   "1h",
+   "4h"
+  ],
+  "type": "band"
+ },
+ {
+  "symbol": "SUIUSDT",
+  "tf": "1h",
+  "candle": 1797976800000,
+  "price": 0.5849,
+  "mid": 0.557925,
+  "upper": 0.5775749236639739,
+  "lower": 0.5382750763360261,
+  "pctb": 1.1863894349232473,
+  "rsi": 69.53912151259192,
+  "side": "upper",
+  "level": "touch",
+  "squeeze": false,
+  "ts": 1797977106,
+  "time": "2026-12-23 05:05",
+  "confluence": [],
   "type": "band"
  }
 ]
