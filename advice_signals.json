@@ -52898,5 +52898,70 @@
   "sl": 0.550888392231953,
   "tp1": 0.5679348233041409,
   "tp2": 0.576069646608282
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "candle": 1797912000000,
+  "price": 1491.43,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -15,
+    "note": "ADX 31: xu hướng giảm mạnh"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 10,
+    "note": "xu hướng lẫn lộn (giá trên EMA200, EMA20 dưới EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": 0,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -0.7,
+    "note": "RSI 47: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": -10,
+    "note": "K 87 cắt xuống D từ vùng quá mua"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.62)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.8 lần TB20)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 14.637085397692688,
+  "rsi": 47.0272283360022,
+  "adx": 31.087595227430512,
+  "swing_low": 1458.39,
+  "swing_high": 1515.0,
+  "score": -24,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1797915870,
+  "time": "2026-12-22 12:04",
+  "sl": 1513.385628096539,
+  "tp1": 1469.4743719034611,
+  "tp2": 1447.518743806922
  }
 ]
