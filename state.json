@@ -150,5 +150,9 @@
  "ETHUSDT|4h|upper": {
   "candle": 1798099200000,
   "level": "touch"
+ },
+ "ETHUSDT|1d|upper": {
+  "candle": 1798070400000,
+  "level": "near"
  }
 }
