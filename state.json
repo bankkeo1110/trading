@@ -120,12 +120,12 @@
   "level": "near"
  },
  "SOLUSDT|1h|upper": {
-  "candle": 1798189200000,
+  "candle": 1798192800000,
   "level": "near"
  },
  "SUIUSDT|1h|upper": {
   "candle": 1798192800000,
-  "level": "near"
+  "level": "touch"
  },
  "ETHUSDT|1h|upper": {
   "candle": 1798192800000,
@@ -149,11 +149,11 @@
  },
  "ETHUSDT|4h|upper": {
   "candle": 1798185600000,
-  "level": "near"
+  "level": "touch"
  },
  "ETHUSDT|1d|upper": {
   "candle": 1798156800000,
-  "level": "near"
+  "level": "touch"
  },
  "BTCUSDT|1d|upper": {
   "candle": 1798156800000,
