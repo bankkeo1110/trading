@@ -1,5 +1,29 @@
 [
  {
+  "time": "2026-12-28 01:27",
+  "ok": true,
+  "error": "",
+  "report": "TỔNG QUAN: 648 lệnh đã chấm, thắng 58,2% (hoà vốn khoảng 50%), lãi trung bình +0,23%/lệnh. Nếu chưa trừ phí và trượt giá thì lợi thế thực còn mỏng hơn.\n\nTHEO NHÓM:\n- Tốt: SOL (60%, +0,51%), bán mạnh (64%, +0,51%), điểm từ 50 (50–64: 64%; 65+: 70%). Mua mạnh 77% nhưng mới 17 lệnh.\n- Kém: MUA thường (47%, −0,44%), điểm 20–49 (52–54%, gần như không lãi), BTC (−0,06%). Khung 1d −0,57% nhưng chỉ 19 lệnh.\n- Đảo chiều thắng 60% nhưng lãi 0%, kém thuận xu hướng (+0,35%).\n\nCHỈ BÁO:\n- Bollinger đang hại: cùng chiều chỉ 48% (−0,41%), ngược chiều 65% (+0,81%).\n- MACD có ích: cùng chiều 60% (+0,53%), ngược chiều 53% (−0,26%).\n- Cùng chiều khung 1d nhỉnh hơn (61% so với 57%).\n\nLỆNH THUA GẦN ĐÂY:\n- Rạng sáng 25/12, BTC, ETH, SOL, SUI cùng thua 3–4,6% do bán đảo chiều (xác nhận −50) trong khi EMA còn hướng lên. Đây gần như một cú sai chung của cả thị trường, không phải 4 bằng chứng độc lập.\n- Nhiều lệnh MUA thua đi ngược khung 1d (−8).\n\nLỜI KHUYÊN: Ưu tiên tín hiệu điểm từ 50; thận trọng với MUA điểm thấp, nhất là khi khung 1d đang giảm. Đừng vào cùng lúc nhiều coin theo một hướng, và luôn đặt cắt lỗ.",
+  "changes": [
+   {
+    "param": "w_bb",
+    "old": 1,
+    "new": 0.7,
+    "reason": "Bollinger cùng chiều thắng 47,9%, lãi TB −0,41% (125 lệnh); ngược chiều thắng 65,1%, +0,81% (131 lệnh). Giảm 30% để bớt ảnh hưởng."
+   },
+   {
+    "param": "w_macd",
+    "old": 1,
+    "new": 1.2,
+    "reason": "MACD cùng chiều thắng 59,7%, +0,53% (262 lệnh); ngược chiều 52,8%, −0,26% (270 lệnh). Chỉ tăng 20% vì nhóm MACD trung tính cũng tốt (67,3%)."
+   }
+  ],
+  "rejected": [],
+  "resolved": 648,
+  "params_id": "7817b218",
+  "summary": "Đã chấm 648 tín hiệu: 357 đúng, 256 sai, 35 hết hạn (tỉ lệ đúng 58%, lãi/lỗ TB 0.23%).\nTheo khung: 1d 53% (19), 1h 59% (495), 4h 57% (134)\nTheo coin: BTC 57% (166), ETH 60% (159), SOL 60% (163), SUI 56% (160)\nCanh mua/bán: 105/173 đi đúng hướng sau 12 nến.\nĐang chờ kết quả: 25."
+ },
+ {
   "time": "2026-12-21 00:42",
   "ok": true,
   "error": "",
