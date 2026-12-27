@@ -96,12 +96,12 @@
   "watch_candle": 1797724800000
  },
  "SOLUSDT|4h|lower": {
-  "candle": 1797926400000,
+  "candle": 1798401600000,
   "level": "near"
  },
  "BTCUSDT|1h|lower": {
   "candle": 1798412400000,
-  "level": "near"
+  "level": "touch"
  },
  "SOLUSDT|1h|lower": {
   "candle": 1798412400000,
