@@ -59346,5 +59346,65 @@
   "sl": 0.6194252288702534,
   "tp1": 0.5089747711297467,
   "tp2": 0.45374954225949327
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "1d",
+  "candle": 1798329600000,
+  "price": 49282.2,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -15,
+    "note": "ADX 30: xu hướng giảm mạnh"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -30,
+    "note": "xu hướng giảm rõ (giá < EMA200, EMA20 < EMA50 < EMA200)"
+   },
+   {
+    "name": "MACD",
+    "points": 0,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -0.6,
+    "note": "RSI 48: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": -10,
+    "note": "K 95 cắt xuống D từ vùng quá mua"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.80)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.6 lần TB20)"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": -1,
+  "atr": 2651.116207926515,
+  "rsi": 47.52932804266413,
+  "adx": 30.472768030840644,
+  "swing_low": 43817.8,
+  "swing_high": 50704.68,
+  "score": -56,
+  "rating": "strong_sell",
+  "type": "advice",
+  "ts": 1798416336,
+  "time": "2026-12-28 07:05",
+  "sl": 53258.87431188977,
+  "tp1": 45305.525688110225,
+  "tp2": 41328.85137622045
  }
 ]
