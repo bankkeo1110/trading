@@ -61086,7 +61086,10 @@
   "time": "2026-12-29 09:00",
   "sl": 59.17067128427314,
   "tp1": 60.709328715726855,
-  "tp2": 61.47865743145371
+  "tp2": 61.47865743145371,
+  "outcome": "loss",
+  "bars": 14,
+  "pnl_pct": -1.28
  },
  {
   "symbol": "SOLUSDT",
@@ -61347,5 +61350,200 @@
   "sl": 0.5595289089872603,
   "tp1": 0.5426710910127398,
   "tp2": 0.5342421820254795
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "4h",
+  "candle": 1798545600000,
+  "price": 48276.84,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -10,
+    "note": "ADX 22: xu hướng giảm vừa"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 trên EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": -20,
+    "note": "MACD dưới đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -1.2,
+    "note": "RSI 45: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 3,
+    "note": "K 16: vùng quá bán"
+   },
+   {
+    "name": "Bollinger",
+    "points": 5,
+    "note": "giá gần BB dưới"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (1.3 lần TB20)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 774.7459774793717,
+  "rsi": 45.10515454906739,
+  "adx": 22.133945855913588,
+  "swing_low": 47676.34,
+  "swing_high": 49442.39,
+  "score": -41,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1798560238,
+  "time": "2026-12-29 23:03",
+  "sl": 49438.958966219056,
+  "tp1": 47114.72103378094,
+  "tp2": 45952.60206756188
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "candle": 1798556400000,
+  "price": 1544.65,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -10,
+    "note": "ADX 24: xu hướng giảm vừa"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 dưới EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": -20,
+    "note": "MACD dưới đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -2.5,
+    "note": "RSI 40: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 3,
+    "note": "K 5: vùng quá bán"
+   },
+   {
+    "name": "Bollinger",
+    "points": 5,
+    "note": "giá gần BB dưới"
+   },
+   {
+    "name": "Khối lượng",
+    "points": -5,
+    "note": "nến giảm với khối lượng gấp 2.4 lần TB20"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 12.99233220118155,
+  "rsi": 39.94881575522146,
+  "adx": 24.037795055413348,
+  "swing_low": 1534.23,
+  "swing_high": 1578.59,
+  "score": -48,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1798560238,
+  "time": "2026-12-29 23:03",
+  "sl": 1564.1384983017724,
+  "tp1": 1525.1615016982278,
+  "tp2": 1505.6730033964554
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tf": "4h",
+  "candle": 1798545600000,
+  "price": 1544.65,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 0,
+    "note": "ADX 17: thị trường đi ngang, tín hiệu xu hướng kém tin cậy"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -5.0,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 trên EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": -10.0,
+    "note": "MACD dưới đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -1.1,
+    "note": "RSI 45: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 28: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.22)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": -2.5,
+    "note": "nến giảm với khối lượng gấp 1.5 lần TB20"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 27.322532389318617,
+  "rsi": 45.451453645563184,
+  "adx": 17.37098112653097,
+  "swing_low": 1521.8,
+  "swing_high": 1587.85,
+  "score": -27,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1798560238,
+  "time": "2026-12-29 23:03",
+  "sl": 1585.633798583978,
+  "tp1": 1503.6662014160222,
+  "tp2": 1462.6824028320443
  }
 ]
