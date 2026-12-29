@@ -24,7 +24,7 @@
   "level": "near"
  },
  "SOLUSDT|1d|squeeze": false,
- "SUIUSDT|1h|squeeze": true,
+ "SUIUSDT|1h|squeeze": false,
  "SUIUSDT|4h|squeeze": false,
  "SUIUSDT|1d|squeeze": true,
  "ETHUSDT|4h|lower": {
@@ -120,20 +120,20 @@
   "level": "near"
  },
  "SOLUSDT|1h|upper": {
-  "candle": 1798502400000,
-  "level": "touch"
- },
- "SUIUSDT|1h|upper": {
-  "candle": 1798502400000,
-  "level": "touch"
- },
- "ETHUSDT|1h|upper": {
   "candle": 1798506000000,
   "level": "near"
  },
- "BTCUSDT|1h|upper": {
-  "candle": 1798502400000,
+ "SUIUSDT|1h|upper": {
+  "candle": 1798506000000,
+  "level": "near"
+ },
+ "ETHUSDT|1h|upper": {
+  "candle": 1798506000000,
   "level": "touch"
+ },
+ "BTCUSDT|1h|upper": {
+  "candle": 1798506000000,
+  "level": "near"
  },
  "SOLUSDT|4h|upper": {
   "candle": 1798200000000,
