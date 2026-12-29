@@ -61087,5 +61087,70 @@
   "sl": 59.17067128427314,
   "tp1": 60.709328715726855,
   "tp2": 61.47865743145371
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tf": "1h",
+  "candle": 1798538400000,
+  "price": 59.45,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -10,
+    "note": "ADX 20: xu hướng giảm vừa"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 dưới EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": -10,
+    "note": "MACD dưới đường tín hiệu (vừa cắt xuống), động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -1.0,
+    "note": "RSI 46: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 24: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.39)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (1.3 lần TB20)"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 0.4726021875970673,
+  "rsi": 45.818647607186506,
+  "adx": 20.078135658863463,
+  "swing_low": 59.35,
+  "swing_high": 60.47,
+  "score": -39,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1798542092,
+  "time": "2026-12-29 18:01",
+  "sl": 60.1589032813956,
+  "tp1": 58.7410967186044,
+  "tp2": 58.032193437208804
  }
 ]
