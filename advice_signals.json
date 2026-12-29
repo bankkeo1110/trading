@@ -61154,7 +61154,10 @@
   "time": "2026-12-29 18:01",
   "sl": 60.1589032813956,
   "tp1": 58.7410967186044,
-  "tp2": 58.032193437208804
+  "tp2": 58.032193437208804,
+  "outcome": "win",
+  "bars": 8,
+  "pnl_pct": 1.19
  },
  {
   "symbol": "ETHUSDT",
@@ -61219,7 +61222,10 @@
   "time": "2026-12-29 19:04",
   "sl": 1567.8873092910483,
   "tp1": 1529.5326907089518,
-  "tp2": 1510.3553814179033
+  "tp2": 1510.3553814179033,
+  "outcome": "win",
+  "bars": 7,
+  "pnl_pct": 1.24
  },
  {
   "symbol": "BTCUSDT",
@@ -61284,7 +61290,10 @@
   "time": "2026-12-29 20:01",
   "sl": 48892.28659062849,
   "tp1": 47851.133409371505,
-  "tp2": 47330.55681874301
+  "tp2": 47330.55681874301,
+  "outcome": "win",
+  "bars": 6,
+  "pnl_pct": 1.08
  },
  {
   "symbol": "SUIUSDT",
@@ -61545,5 +61554,70 @@
   "sl": 1585.633798583978,
   "tp1": 1503.6662014160222,
   "tp2": 1462.6824028320443
+ },
+ {
+  "symbol": "SOLUSDT",
+  "tf": "1h",
+  "candle": 1798567200000,
+  "price": 59.2,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -10,
+    "note": "ADX 20: xu hướng giảm vừa"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -10,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 dưới EMA50)"
+   },
+   {
+    "name": "MACD",
+    "points": -20,
+    "note": "MACD dưới đường tín hiệu, động lượng giảm dần"
+   },
+   {
+    "name": "RSI",
+    "points": -1.9,
+    "note": "RSI 42: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 3,
+    "note": "K 8: vùng quá bán"
+   },
+   {
+    "name": "Bollinger",
+    "points": 5,
+    "note": "giá gần BB dưới"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 5,
+    "note": "nến tăng với khối lượng gấp 1.5 lần TB20"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 0,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 0.495304938640944,
+  "rsi": 42.49810247778939,
+  "adx": 20.39176884623158,
+  "swing_low": 58.73,
+  "swing_high": 60.05,
+  "score": -37,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1798570859,
+  "time": "2026-12-30 02:00",
+  "sl": 59.942957407961416,
+  "tp1": 58.45704259203859,
+  "tp2": 57.71408518407717
  }
 ]
