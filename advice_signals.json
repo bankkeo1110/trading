@@ -62664,7 +62664,10 @@
   "time": "2026-12-31 04:02",
   "sl": 0.5338,
   "tp1": 0.5338,
-  "tp2": 0.5338
+  "tp2": 0.5338,
+  "outcome": "right",
+  "bars": 12,
+  "pnl_pct": 6.05
  },
  {
   "symbol": "BTCUSDT",
@@ -63494,5 +63497,75 @@
   "sl": 1645.73,
   "tp1": 1645.73,
   "tp2": 1645.73
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "candle": 1798704000000,
+  "price": 1636.48,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 5.0,
+    "note": "ADX 43: xu hướng tăng mạnh — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 10.0,
+    "note": "xu hướng tăng rõ (giá > EMA200, EMA20 > EMA50 > EMA200) — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "MACD",
+    "points": 3.3,
+    "note": "MACD trên đường tín hiệu, động lượng giảm dần — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "RSI",
+    "points": 3.9,
+    "note": "RSI 66: nghiêng mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 69: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.71)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.7 lần TB20)"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": -50,
+    "note": "nến giảm đóng dưới đáy nến trước; RSI quay xuống dưới 70"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": -1,
+  "in_zone": false,
+  "ema_trend": 1,
+  "atr": 16.198331243800954,
+  "rsi": 65.62987480915058,
+  "adx": 43.384637400697386,
+  "swing_low": 1580.25,
+  "swing_high": 1659.9,
+  "score": -36,
+  "rating": "sell",
+  "type": "advice",
+  "ts": 1798707702,
+  "time": "2026-12-31 16:01",
+  "sl": 1667.9991656219006,
+  "tp1": 1612.1825031342985,
+  "tp2": 1587.8850062685972
  }
 ]
