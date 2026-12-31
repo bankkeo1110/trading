@@ -31911,7 +31911,10 @@
   "time": "2026-12-07 07:01",
   "sl": 38871.6354340483,
   "tp1": 52312.443697855095,
-  "tp2": 58196.147395710184
+  "tp2": 58196.147395710184,
+  "outcome": "expired",
+  "bars": 24,
+  "pnl_pct": 7.69
  },
  {
   "symbol": "ETHUSDT",
@@ -32112,7 +32115,10 @@
   "time": "2026-12-07 07:01",
   "sl": 49.25698308307089,
   "tp1": 69.42905075078733,
-  "tp2": 77.65810150157466
+  "tp2": 77.65810150157466,
+  "outcome": "expired",
+  "bars": 24,
+  "pnl_pct": -1.31
  },
  {
   "symbol": "SUIUSDT",
@@ -32177,7 +32183,10 @@
   "time": "2026-12-07 07:01",
   "sl": 0.4695143754021164,
   "tp1": 0.6726568737936509,
-  "tp2": 0.7581137475873017
+  "tp2": 0.7581137475873017,
+  "outcome": "expired",
+  "bars": 24,
+  "pnl_pct": -5.36
  },
  {
   "symbol": "ETHUSDT",
@@ -61426,7 +61435,10 @@
   "time": "2026-12-29 23:03",
   "sl": 49438.958966219056,
   "tp1": 47114.72103378094,
-  "tp2": 45952.60206756188
+  "tp2": 45952.60206756188,
+  "outcome": "loss",
+  "bars": 8,
+  "pnl_pct": -2.41
  },
  {
   "symbol": "ETHUSDT",
@@ -62307,7 +62319,10 @@
   "time": "2026-12-30 23:04",
   "sl": 49998.77833994718,
   "tp1": 47784.701660052815,
-  "tp2": 46677.663320105625
+  "tp2": 46677.663320105625,
+  "outcome": "loss",
+  "bars": 2,
+  "pnl_pct": -2.26
  },
  {
   "symbol": "SUIUSDT",
@@ -62576,7 +62591,10 @@
   "time": "2026-12-31 03:09",
   "sl": 60.40348726902113,
   "tp1": 57.25651273097887,
-  "tp2": 55.68302546195774
+  "tp2": 55.68302546195774,
+  "outcome": "loss",
+  "bars": 1,
+  "pnl_pct": -2.67
  },
  {
   "symbol": "SUIUSDT",
@@ -62853,5 +62871,75 @@
   "sl": 48979.535948598204,
   "tp1": 50313.9040514018,
   "tp2": 50981.08810280359
+ },
+ {
+  "symbol": "BTCUSDT",
+  "tf": "1h",
+  "candle": 1798671600000,
+  "price": 49999.98,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": 5.0,
+    "note": "ADX 27: xu hướng tăng vừa — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": 15.0,
+    "note": "xu hướng tăng rõ (giá > EMA200, EMA20 > EMA50 > EMA200) — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "MACD",
+    "points": 10.0,
+    "note": "MACD trên đường tín hiệu, động lượng tăng dần — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "RSI",
+    "points": -15,
+    "note": "RSI 71: quá mua"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": -3,
+    "note": "K 87: vùng quá mua"
+   },
+   {
+    "name": "Bollinger",
+    "points": -10,
+    "note": "giá ở BB trên"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 2.5,
+    "note": "nến tăng với khối lượng gấp 2.0 lần TB20 — giảm trọng số vì quá mua"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": 0,
+    "note": "chưa có — chờ nến giảm đóng dưới đáy nến trước, hoặc RSI quay xuống"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": -1,
+  "in_zone": true,
+  "ema_trend": 1,
+  "atr": 448.9672699212808,
+  "rsi": 70.61515476887,
+  "adx": 26.825124659881602,
+  "swing_low": 48198.09,
+  "swing_high": 50150.0,
+  "score": -4,
+  "rating": "watch_sell",
+  "type": "advice",
+  "ts": 1798675491,
+  "time": "2026-12-31 07:04",
+  "sl": 49999.98,
+  "tp1": 49999.98,
+  "tp2": 49999.98
  }
 ]
