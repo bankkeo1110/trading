@@ -1,12 +1,12 @@
 {
- "resolved": 717,
- "pending": 26,
+ "resolved": 718,
+ "pending": 25,
  "skipped": 0,
  "overall": {
-  "n": 717,
+  "n": 718,
   "win": 388,
   "loss": 291,
-  "expired": 38,
+  "expired": 39,
   "win_rate": 0.571,
   "avg_pnl": 0.2
  },
@@ -36,12 +36,12 @@
    "avg_pnl": 0.42
   },
   "SUI": {
-   "n": 177,
+   "n": 178,
    "win": 92,
    "loss": 74,
-   "expired": 11,
+   "expired": 12,
    "win_rate": 0.554,
-   "avg_pnl": 0.22
+   "avg_pnl": 0.2
   }
  },
  "by_tf": {
@@ -54,10 +54,10 @@
    "avg_pnl": -0.01
   },
   "1h": {
-   "n": 547,
+   "n": 548,
    "win": 310,
    "loss": 223,
-   "expired": 14,
+   "expired": 15,
    "win_rate": 0.582,
    "avg_pnl": 0.2
   },
@@ -88,12 +88,12 @@
    "avg_pnl": 0.35
   },
   "strong_buy": {
-   "n": 21,
+   "n": 22,
    "win": 15,
    "loss": 6,
-   "expired": 0,
+   "expired": 1,
    "win_rate": 0.714,
-   "avg_pnl": 0.85
+   "avg_pnl": 0.65
   },
   "strong_sell": {
    "n": 270,
@@ -106,12 +106,12 @@
  },
  "by_kind": {
   "reversal": {
-   "n": 251,
+   "n": 252,
    "win": 138,
    "loss": 86,
-   "expired": 27,
+   "expired": 28,
    "win_rate": 0.616,
-   "avg_pnl": 0.11
+   "avg_pnl": 0.09
   },
   "trend": {
    "n": 466,
@@ -140,12 +140,12 @@
    "avg_pnl": 0.15
   },
   "50-64": {
-   "n": 245,
+   "n": 246,
    "win": 151,
    "loss": 88,
-   "expired": 6,
+   "expired": 7,
    "win_rate": 0.632,
-   "avg_pnl": 0.48
+   "avg_pnl": 0.47
   },
   "65+": {
    "n": 46,
@@ -158,12 +158,12 @@
  },
  "by_params": {
   "7817b218": {
-   "n": 678,
+   "n": 679,
    "win": 366,
    "loss": 274,
-   "expired": 38,
+   "expired": 39,
    "win_rate": 0.572,
-   "avg_pnl": 0.19
+   "avg_pnl": 0.18
   },
   "cũ": {
    "n": 39,
@@ -177,12 +177,12 @@
  "indicators": {
   "ADX/DI": {
    "agree": {
-    "n": 412,
+    "n": 413,
     "win": 215,
     "loss": 184,
-    "expired": 13,
+    "expired": 14,
     "win_rate": 0.539,
-    "avg_pnl": 0.22
+    "avg_pnl": 0.21
    },
    "against": {
     "n": 249,
@@ -211,12 +211,12 @@
     "avg_pnl": -0.36
    },
    "against": {
-    "n": 159,
+    "n": 160,
     "win": 90,
     "loss": 64,
-    "expired": 5,
+    "expired": 6,
     "win_rate": 0.584,
-    "avg_pnl": 0.52
+    "avg_pnl": 0.49
    },
    "neutral": {
     "n": 425,
@@ -237,12 +237,12 @@
     "avg_pnl": 0.29
    },
    "against": {
-    "n": 233,
+    "n": 234,
     "win": 125,
     "loss": 82,
-    "expired": 26,
+    "expired": 27,
     "win_rate": 0.604,
-    "avg_pnl": 0.01
+    "avg_pnl": -0.0
    },
    "neutral": {
     "n": 0,
@@ -263,12 +263,12 @@
     "avg_pnl": 0.31
    },
    "against": {
-    "n": 174,
+    "n": 175,
     "win": 90,
     "loss": 77,
-    "expired": 7,
+    "expired": 8,
     "win_rate": 0.539,
-    "avg_pnl": 0.13
+    "avg_pnl": 0.11
    },
    "neutral": {
     "n": 80,
@@ -281,12 +281,12 @@
   },
   "Khối lượng": {
    "agree": {
-    "n": 159,
+    "n": 160,
     "win": 93,
     "loss": 57,
-    "expired": 9,
+    "expired": 10,
     "win_rate": 0.62,
-    "avg_pnl": 0.26
+    "avg_pnl": 0.24
    },
    "against": {
     "n": 23,
@@ -307,12 +307,12 @@
   },
   "MACD": {
    "agree": {
-    "n": 309,
+    "n": 310,
     "win": 169,
     "loss": 126,
-    "expired": 14,
+    "expired": 15,
     "win_rate": 0.573,
-    "avg_pnl": 0.42
+    "avg_pnl": 0.41
    },
    "against": {
     "n": 289,
@@ -333,12 +333,12 @@
   },
   "RSI": {
    "agree": {
-    "n": 474,
+    "n": 475,
     "win": 250,
     "loss": 208,
-    "expired": 16,
+    "expired": 17,
     "win_rate": 0.546,
-    "avg_pnl": 0.17
+    "avg_pnl": 0.16
    },
    "against": {
     "n": 240,
@@ -375,22 +375,22 @@
     "avg_pnl": 0.47
    },
    "neutral": {
-    "n": 291,
+    "n": 292,
     "win": 162,
     "loss": 115,
-    "expired": 14,
+    "expired": 15,
     "win_rate": 0.585,
-    "avg_pnl": 0.2
+    "avg_pnl": 0.19
    }
   },
   "Xác nhận đảo chiều": {
    "agree": {
-    "n": 233,
+    "n": 234,
     "win": 129,
     "loss": 77,
-    "expired": 27,
+    "expired": 28,
     "win_rate": 0.626,
-    "avg_pnl": 0.08
+    "avg_pnl": 0.07
    },
    "against": {
     "n": 0,
