@@ -29,7 +29,7 @@
  "SUIUSDT|1d|squeeze": false,
  "ETHUSDT|4h|lower": {
   "candle": 1798862400000,
-  "level": "near"
+  "level": "touch"
  },
  "SUIUSDT|1d|lower": {
   "candle": 1798848000000,
@@ -104,15 +104,15 @@
   "level": "near"
  },
  "SOLUSDT|1h|lower": {
-  "candle": 1798862400000,
+  "candle": 1798866000000,
   "level": "near"
  },
  "SUIUSDT|1h|lower": {
-  "candle": 1798862400000,
+  "candle": 1798866000000,
   "level": "near"
  },
  "ETHUSDT|1h|lower": {
-  "candle": 1798855200000,
+  "candle": 1798866000000,
   "level": "near"
  },
  "SUIUSDT|4h|lower": {
