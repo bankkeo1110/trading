@@ -65543,7 +65543,10 @@
   "time": "2027-01-02 08:04",
   "sl": 57.53,
   "tp1": 57.53,
-  "tp2": 57.53
+  "tp2": 57.53,
+  "outcome": "wrong",
+  "bars": 12,
+  "pnl_pct": -0.03
  },
  {
   "symbol": "SUIUSDT",
@@ -65613,7 +65616,10 @@
   "time": "2027-01-02 08:04",
   "sl": 0.5279,
   "tp1": 0.5279,
-  "tp2": 0.5279
+  "tp2": 0.5279,
+  "outcome": "wrong",
+  "bars": 12,
+  "pnl_pct": -1.57
  },
  {
   "symbol": "ETHUSDT",
@@ -66377,5 +66383,75 @@
   "sl": 1506.8537344723447,
   "tp1": 1552.4987965829653,
   "tp2": 1572.7675931659303
+ },
+ {
+  "symbol": "ETHUSDT",
+  "tf": "1h",
+  "candle": 1798891200000,
+  "price": 1526.25,
+  "parts": [
+   {
+    "name": "ADX/DI",
+    "points": -7.5,
+    "note": "ADX 44: xu hướng giảm mạnh — giảm trọng số vì quá bán"
+   },
+   {
+    "name": "EMA 20/50/200",
+    "points": -5.0,
+    "note": "xu hướng lẫn lộn (giá dưới EMA200, EMA20 dưới EMA50) — giảm trọng số vì quá bán"
+   },
+   {
+    "name": "MACD",
+    "points": -5.0,
+    "note": "MACD dưới đường tín hiệu, động lượng tăng dần — giảm trọng số vì quá bán"
+   },
+   {
+    "name": "RSI",
+    "points": -4.5,
+    "note": "RSI 32: nghiêng bán"
+   },
+   {
+    "name": "Stoch RSI",
+    "points": 0,
+    "note": "K 80: trung tính"
+   },
+   {
+    "name": "Bollinger",
+    "points": 0,
+    "note": "giá trong dải (%B 0.30)"
+   },
+   {
+    "name": "Khối lượng",
+    "points": 0,
+    "note": "khối lượng bình thường (0.8 lần TB20)"
+   },
+   {
+    "name": "Xác nhận đảo chiều",
+    "points": 0,
+    "note": "chưa có — chờ nến tăng đóng trên đỉnh nến trước, hoặc RSI quay lên"
+   },
+   {
+    "name": "Khung 1d",
+    "points": -8,
+    "note": "khung ngày đang giảm: mua chỉ là đánh hồi, nên đi khối lượng nhỏ"
+   }
+  ],
+  "params_id": "7817b218",
+  "zone": 1,
+  "in_zone": false,
+  "ema_trend": 0,
+  "atr": 13.50949312209313,
+  "rsi": 32.12890133467877,
+  "adx": 43.73827346070997,
+  "swing_low": 1513.61,
+  "swing_high": 1549.26,
+  "score": -30,
+  "rating": "watch_buy",
+  "type": "advice",
+  "ts": 1798894979,
+  "time": "2027-01-02 20:02",
+  "sl": 1526.25,
+  "tp1": 1526.25,
+  "tp2": 1526.25
  }
 ]
